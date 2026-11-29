@@ -1,0 +1,6 @@
+{
+  "name": "BreatheWise - Bhopal Clean Air Pilot",
+  "description": "AI-powered family respiratory protection and transparent community clean-air action platform for Bhopal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

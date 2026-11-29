@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>BreatheWise - AI Family &amp; Community Clean-Air Assistant</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"tertiary":"#322400","on-primary-fixed-variant":"#274e3d","surface-dim":"#d0daf0","surface-variant":"#d9e3f9","on-error":"#ffffff","inverse-surface":"#273141","error":"#ba1a1a","outline-variant":"#c1c8c2","on-secondary":"#ffffff","on-primary-container":"#86af99","surface-container-highest":"#d9e3f9","on-secondary-fixed-variant":"#005235","on-primary-fixed":"#002114","surface-container-lowest":"#ffffff","secondary-container":"#92f7c3","on-tertiary":"#ffffff","primary-fixed-dim":"#a5d0b9","outline":"#717973","primary-container":"#1b4332","inverse-on-surface":"#ebf1ff","on-error-container":"#93000a","secondary-fixed":"#92f7c3","on-primary":"#ffffff","tertiary-fixed":"#ffdf96","surface-container":"#e7eeff","inverse-primary":"#a5d0b9","surface-container-high":"#dee8ff","tertiary-fixed-dim":"#e7c268","surface-container-low":"#f0f3ff","on-secondary-container":"#00734d","on-surface":"#121c2c","on-tertiary-fixed":"#251a00","surface-tint":"#3f6653","background":"#f9f9ff","on-background":"#121c2c","error-container":"#ffdad6","on-secondary-fixed":"#002113","surface-bright":"#f9f9ff","on-tertiary-container":"#c4a24c","surface":"#f9f9ff","primary":"#012d1d","on-tertiary-fixed-variant":"#5a4400","secondary":"#006c48","secondary-fixed-dim":"#75daa8","primary-fixed":"#c1ecd4","on-surface-variant":"#414844","tertiary-container":"#4c3900"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-xs":"0.25rem","gutter":"1.5rem","space-sm":"0.5rem","space-lg":"1.5rem","margin":"2rem","margin-sm":"1rem","gutter-sm":"1rem","space-md":"1rem","space-xl":"2.5rem"},"fontFamily":{"display-lg-mobile":["Plus Jakarta Sans"],"label-sm":["Space Grotesk"],"headline-lg":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"display-lg":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"headline-xl":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"label-lg":["Space Grotesk"],"label-md":["Space Grotesk"],"headline-md":["Plus Jakarta Sans"],"headline-xl-mobile":["Plus Jakarta Sans"]},"fontSize":{"display-lg-mobile":["38px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.05em","fontWeight":"500"}],"headline-lg":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"400"}],"display-lg":["56px",{"lineHeight":"64px","letterSpacing":"-0.03em","fontWeight":"700"}],"body-sm":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"headline-sm":["18px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"600"}],"headline-xl":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-md":["16px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"18px","letterSpacing":"0.04em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.03em","fontWeight":"500"}],"headline-md":["22px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"600"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"700"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(27,67,50,0.05)]"><div class="h-20 w-full max-w-[1280px] mx-auto px-gutter flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md"><img alt="BreatheWise Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDCdbZqCO7G-jaLmM2E2V3Vs1Z7p7HeBIlAsczshnZ1iUE1fIedfyvBOhqNsWNKHjEBzx0szkbJ3Q_V9LymN0nlc0mQYWD54BHs0gZrNTE59jxsslgYJEtS4NaaI8ilHh3-AZlP9sxu-pM5pAnsaknbyzFo3bV7bAqWWXgISBkr7AjrxCv-8ODtrHCrhgje0x4Kr6LFg4jGBjztdaPRUXJmWkYC9VAFONf92ue-ljMI"/><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-primary tracking-tight">BreatheWise</span><span class="font-label-sm text-label-sm text-on-secondary-container bg-secondary-container/50 px-space-xs py-0.5 rounded-full uppercase">Bhopal Pilot</span></div><span class="hidden lg:inline-block font-label-sm text-label-sm text-on-surface-variant">Breathe Better. Live Smarter.</span></div></div><div class="hidden xl:flex items-center gap-space-sm bg-surface-container-lowest px-space-md py-space-xs rounded-full shadow-[0_2px_6px_rgba(27,67,50,0.04)]"><span class="material-symbols-outlined text-secondary text-[18px]">location_on</span><div class="flex flex-col"><span class="font-label-md text-label-md text-primary font-semibold">Arera Colony / TT Nagar, Bhopal</span><span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-secondary inline-block animate-pulse"></span>MPPCB Station • 1.4 km away • 18 min ago</span></div></div><nav class="hidden md:flex items-center gap-space-xs bg-surface-container-low p-1.5 rounded-full" data-active-classes="bg-primary-container text-on-primary font-semibold shadow-[0_2px_8px_rgba(27,67,50,0.12)]"><a class="px-space-md py-2 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="airview-dashboard" href="#">AirView Dashboard</a><a class="px-space-md py-2 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="breatheplan-ai" href="#">BreathePlan AI</a><a class="px-space-md py-2 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="report-issue" href="#">Report Issue</a><a class="px-space-md py-2 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="community-action-board" href="#">Community Action</a><a aria-current="page" class="px-space-md py-2 rounded-full transition-all bg-primary-container text-on-primary font-semibold shadow-[0_2px_8px_rgba(27,67,50,0.12)]" data-path="impactproof" href="#">ImpactProof</a><a class="px-space-md py-2 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="green-recognition" href="#">Recognition</a></nav><div class="flex items-center gap-space-sm"><button aria-label="AQI Caution Trigger" class="flex items-center gap-1 bg-surface-container-low px-2 py-1 rounded-full text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[18px] text-tertiary-container">notifications_active</span><span class="hidden 2xl:inline font-label-sm text-label-sm text-on-tertiary-container font-semibold">Advisory Active</span></button><div class="flex items-center bg-surface-container-low rounded-full p-0.5 text-on-surface-variant font-label-sm text-label-sm"><button class="px-2 py-1 rounded-full bg-surface-container-lowest text-primary font-bold shadow-[0_1px_3px_rgba(0,0,0,0.06)]" type="button">EN</button><button class="px-2 py-1 rounded-full text-on-surface-variant hover:text-on-surface" type="button">हिन्दी</button></div><button aria-label="Notifications" class="w-8 h-8 rounded-full flex items-center justify-center bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span></button><div class="flex items-center gap-space-sm pl-space-xs"><div class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold text-xs ring-2 ring-secondary-container">PS</div><div class="hidden lg:flex flex-col"><span class="font-label-md text-label-md text-primary font-semibold leading-tight">Civic Auditor</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-tight">Ward Technical Cell</span></div></div></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full">
+<!-- Top Environmental Atmospheric Banner & Pilot Metadata Header -->
+<section class="w-full bg-gradient-to-b from-surface-container-low via-surface to-background pb-space-lg">
+<div class="w-full max-w-[1280px] mx-auto px-gutter pt-space-lg">
+<!-- Meta breadcrumbs & simulated audit badge -->
+<div class="flex flex-wrap items-center justify-between gap-space-sm mb-space-sm">
+<div class="flex flex-wrap items-center gap-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm font-semibold tracking-wider uppercase">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-container animate-pulse"></span>
+            Pilot Sector E-5 Arera Colony
+          </span>
+<span class="text-outline-variant font-label-sm text-label-sm">•</span>
+<span class="font-label-md text-label-md text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">science</span>
+            Scientific Verification &amp; Telemetry Ledger
+          </span>
+<span class="text-outline-variant font-label-sm text-label-sm">•</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Bhopal Ward 48</span>
+</div>
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[14px]">science</span>
+<span>Illustrative Demo Data • Experimental Airshed Ledger</span>
+</div>
+</div>
+<!-- Main Section Headline & Actions -->
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-space-lg pt-space-xs">
+<div class="max-w-3xl space-y-space-xs">
+<h1 class="font-headline-xl text-headline-xl text-primary font-bold tracking-tight">
+            ImpactProof: Empirical Civic Clean-Air Analytics
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+            Separating civic effort from atmospheric proof. An action completed is a civic achievement; an atmospheric reduction is a meteorologically verified measurement. We never conflate localized participation with regional air quality causality without multi-sensor baseline controls.
+          </p>
+</div>
+<!-- Action Control Group -->
+<div class="flex flex-wrap items-center gap-space-sm shrink-0">
+<div class="flex items-center bg-surface-container-lowest shadow-sm rounded-full p-1 border border-outline-variant/30">
+<button class="px-3 py-1.5 rounded-full bg-primary-container text-on-primary font-label-md text-label-md font-semibold shadow-sm transition-all" id="btn-period-30d">
+              Last 30 Days (Nov–Dec 2024)
+            </button>
+<button class="px-3 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all" id="btn-period-inversion">
+              Winter Inversion Cycle
+            </button>
+</div>
+<button class="flex items-center gap-1.5 px-4 py-2 rounded-full bg-surface-container-lowest text-primary font-label-md text-label-md font-semibold hover:bg-surface-container-low shadow-sm border border-outline-variant/40 transition-all">
+<span class="material-symbols-outlined text-[18px] text-secondary">file_download</span>
+<span>MPPCB Correlated Audit PDF</span>
+</button>
+<button class="flex items-center gap-1 px-3 py-2 rounded-full text-on-surface-variant hover:text-primary font-label-md text-label-md hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[18px]">info</span>
+<span>Methodology v1.4</span>
+</button>
+</div>
+</div>
+<!-- Philosophy Callout Box -->
+<div class="mt-space-lg p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-space-md border-l-4 border-secondary">
+<div class="flex items-start gap-space-sm">
+<div class="w-9 h-9 rounded-full bg-secondary-container/60 flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-on-secondary-container text-[20px]">balance</span>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm text-primary font-semibold">
+              The BreatheWise Causality Standard
+            </div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+              CPCB guidelines mandate that localized interventions must account for regional boundary layer height, ambient wind vector changes, and temperature inversions before asserting clean-air dividends. Local micro-corridor reduction does not indicate or prove regional airshed AQI improvement.
+            </p>
+</div>
+</div>
+<div class="flex items-center gap-space-md shrink-0 text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-secondary"></span> 1 Calibrated Node
+          </span>
+<span class="flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span> 1 Reference Station
+          </span>
+<span class="flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-surface-container-highest"></span> AWS Weather Sensor
+          </span>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION: CPCB NAQI Threshold Indicators & Civic Alert Calibration -->
+<section class="w-full max-w-[1280px] mx-auto px-gutter py-space-md">
+<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm border border-outline-variant/30 space-y-space-md">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm pb-space-sm border-b border-surface-container-high">
+<div>
+<div class="flex items-center gap-2">
+<span class="px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm font-semibold uppercase tracking-wider">
+              Statutory Benchmark
+            </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">Ministry of Environment, Forest &amp; Climate Change</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-primary font-bold mt-1">
+            Central Pollution Control Board (CPCB) NAQI Standard &amp; Thresholds
+          </h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            Differentiating between the unitless National Air Quality Index (NAQI 0–500 scale) and particulate PM10 24-hour concentration (measured in µg/m³).
+          </p>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<span class="px-3 py-1 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm border border-outline-variant/30">
+            CPCB Notification B-29016/20/90/PCI-L
+          </span>
+</div>
+</div>
+<!-- 6 CPCB NAQI Categories Grid -->
+<div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-space-sm">
+<!-- 1. Good -->
+<div class="p-space-sm rounded-xl bg-[#008f51]/10 border border-[#008f51]/30 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-bold uppercase text-[#008f51]">Good</span>
+<span class="w-2.5 h-2.5 rounded-full bg-[#008f51]"></span>
+</div>
+<div class="font-headline-sm text-headline-sm text-primary font-bold mt-1">0 – 50</div>
+<span class="text-[11px] font-label-sm text-on-surface-variant block">AQI (0–500 Index)</span>
+</div>
+<div class="mt-3 pt-2 border-t border-[#008f51]/20">
+<span class="text-[11px] font-label-sm text-on-surface-variant block uppercase font-medium">PM10 (24h)</span>
+<span class="font-label-md text-label-md font-bold text-primary">0 – 50 <span class="text-[10px] font-normal text-on-surface-variant">µg/m³</span></span>
+</div>
+</div>
+<!-- 2. Satisfactory -->
+<div class="p-space-sm rounded-xl bg-[#68a737]/10 border border-[#68a737]/30 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-bold uppercase text-[#528d22]">Satisfactory</span>
+<span class="w-2.5 h-2.5 rounded-full bg-[#68a737]"></span>
+</div>
+<div class="font-headline-sm text-headline-sm text-primary font-bold mt-1">51 – 100</div>
+<span class="text-[11px] font-label-sm text-on-surface-variant block">AQI (0–500 Index)</span>
+</div>
+<div class="mt-3 pt-2 border-t border-[#68a737]/20">
+<span class="text-[11px] font-label-sm text-on-surface-variant block uppercase font-medium">PM10 (24h)</span>
+<span class="font-label-md text-label-md font-bold text-primary">51 – 100 <span class="text-[10px] font-normal text-on-surface-variant">µg/m³</span></span>
+</div>
+</div>
+<!-- 3. Moderate -->
+<div class="p-space-sm rounded-xl bg-[#e6aa00]/10 border border-[#e6aa00]/30 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-bold uppercase text-[#ad7d00]">Moderate</span>
+<span class="w-2.5 h-2.5 rounded-full bg-[#e6aa00]"></span>
+</div>
+<div class="font-headline-sm text-headline-sm text-primary font-bold mt-1">101 – 200</div>
+<span class="text-[11px] font-label-sm text-on-surface-variant block">AQI (0–500 Index)</span>
+</div>
+<div class="mt-3 pt-2 border-t border-[#e6aa00]/20">
+<span class="text-[11px] font-label-sm text-on-surface-variant block uppercase font-medium">PM10 (24h)</span>
+<span class="font-label-md text-label-md font-bold text-primary">101 – 250 <span class="text-[10px] font-normal text-on-surface-variant">µg/m³</span></span>
+</div>
+</div>
+<!-- 4. Poor -->
+<div class="p-space-sm rounded-xl bg-[#f28e2b]/10 border border-[#f28e2b]/30 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-bold uppercase text-[#c06509]">Poor</span>
+<span class="w-2.5 h-2.5 rounded-full bg-[#f28e2b]"></span>
+</div>
+<div class="font-headline-sm text-headline-sm text-primary font-bold mt-1">201 – 300</div>
+<span class="text-[11px] font-label-sm text-on-surface-variant block">AQI (0–500 Index)</span>
+</div>
+<div class="mt-3 pt-2 border-t border-[#f28e2b]/20">
+<span class="text-[11px] font-label-sm text-on-surface-variant block uppercase font-medium">PM10 (24h)</span>
+<span class="font-label-md text-label-md font-bold text-primary">251 – 350 <span class="text-[10px] font-normal text-on-surface-variant">µg/m³</span></span>
+</div>
+</div>
+<!-- 5. Very Poor -->
+<div class="p-space-sm rounded-xl bg-[#e15759]/10 border border-[#e15759]/30 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-bold uppercase text-[#ba1a1a]">Very Poor</span>
+<span class="w-2.5 h-2.5 rounded-full bg-[#e15759]"></span>
+</div>
+<div class="font-headline-sm text-headline-sm text-primary font-bold mt-1">301 – 400</div>
+<span class="text-[11px] font-label-sm text-on-surface-variant block">AQI (0–500 Index)</span>
+</div>
+<div class="mt-3 pt-2 border-t border-[#e15759]/20">
+<span class="text-[11px] font-label-sm text-on-surface-variant block uppercase font-medium">PM10 (24h)</span>
+<span class="font-label-md text-label-md font-bold text-primary">351 – 430 <span class="text-[10px] font-normal text-on-surface-variant">µg/m³</span></span>
+</div>
+</div>
+<!-- 6. Severe -->
+<div class="p-space-sm rounded-xl bg-[#85193c]/10 border border-[#85193c]/30 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-bold uppercase text-[#85193c]">Severe</span>
+<span class="w-2.5 h-2.5 rounded-full bg-[#85193c]"></span>
+</div>
+<div class="font-headline-sm text-headline-sm text-primary font-bold mt-1">401 – 500</div>
+<span class="text-[11px] font-label-sm text-on-surface-variant block">AQI (0–500 Index)</span>
+</div>
+<div class="mt-3 pt-2 border-t border-[#85193c]/20">
+<span class="text-[11px] font-label-sm text-on-surface-variant block uppercase font-medium">PM10 (24h)</span>
+<span class="font-label-md text-label-md font-bold text-primary">430+ <span class="text-[10px] font-normal text-on-surface-variant">µg/m³</span></span>
+</div>
+</div>
+</div>
+<!-- Configurable Project Alert Calibration Card -->
+<div class="p-space-md rounded-xl bg-surface-container-low border border-outline-variant/30 flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<div class="space-y-1 max-w-2xl">
+<div class="flex flex-wrap items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">Civic Operational Alert Trigger</span>
+<span class="px-2.5 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-bold uppercase">
+              Custom project alert — not an official CPCB threshold
+            </span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Configurable pilot notification limit for ward operations. Triggers automated tanker dispatch requests when persistent localized sensor readings exceed this operational threshold. Not a substitute for statutory regulatory air notifications.
+          </p>
+</div>
+<div class="flex flex-wrap items-center gap-space-md shrink-0 bg-surface-container-lowest p-3 rounded-xl border border-outline-variant/20 shadow-sm">
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface-variant uppercase font-medium" for="custom-threshold-input">Operational PM10 Setpoint</label>
+<div class="flex items-center gap-1.5 mt-0.5">
+<input class="w-24 px-2.5 py-1 text-center font-label-lg text-label-lg font-bold text-primary bg-surface-container rounded-lg border border-outline-variant focus:ring-1 focus:ring-secondary focus:outline-none" id="custom-threshold-input" max="400" min="100" step="5" type="number" value="220"/>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold">µg/m³</span>
+</div>
+</div>
+<div class="h-8 w-px bg-outline-variant/30 hidden sm:block"></div>
+<button class="px-4 py-2 rounded-xl bg-primary text-on-primary hover:bg-primary-container text-label-md font-label-md font-semibold transition-colors flex items-center gap-1.5" onclick="alert('Operational setpoint updated to ' + document.getElementById('custom-threshold-input').value + ' µg/m³. Logged in pilot operations config.')" type="button">
+<span class="material-symbols-outlined text-[16px]">tune</span>
+<span>Update Trigger</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- 4-Tier Analytical Framework Section -->
+<section class="w-full max-w-[1280px] mx-auto px-gutter py-space-md">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">account_tree</span>
+<h2 class="font-headline-sm text-headline-sm text-primary font-bold">
+          Verification Hierarchy &amp; Evidence Tiers
+        </h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">
+        Standard Operating Framework v1.4
+      </span>
+</div>
+<!-- 4 Tiers Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Tier 1 -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="px-2.5 py-1 rounded-full text-label-sm font-label-sm font-semibold bg-surface-container-high text-on-surface">
+              Tier 1
+            </span>
+<span class="material-symbols-outlined text-on-surface-variant text-[20px]">groups</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1">Civic Participation</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Resident turnouts, volunteer hours logged, society meetings, equipment rentals, and advisory notices disseminated.
+          </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant bg-surface-container-low/70 px-2 py-1 rounded-lg">
+<span>Proof: Registry &amp; Sign-ins</span>
+<span class="font-semibold text-primary">Participation Only</span>
+</div>
+</div>
+<!-- Tier 2 -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="px-2.5 py-1 rounded-full text-label-sm font-label-sm font-semibold bg-surface-container text-on-surface">
+              Tier 2
+            </span>
+<span class="material-symbols-outlined text-secondary text-[20px]">task_alt</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1">Verified Physical Action</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Geotagged sprinkling, green dust nets erected, bio-mulching finished, co-signed by 2+ ward witnesses and municipal engineers.
+          </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant bg-surface-container-low/70 px-2 py-1 rounded-lg">
+<span>Proof: Geotag + Witness</span>
+<span class="font-semibold text-secondary">Physical Log</span>
+</div>
+</div>
+<!-- Tier 3 -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between ring-2 ring-secondary/30 hover:shadow-md transition-shadow">
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="px-2.5 py-1 rounded-full text-label-sm font-label-sm font-semibold bg-secondary-container text-on-secondary-container">
+              Tier 3 • Empirical
+            </span>
+<span class="material-symbols-outlined text-secondary text-[20px]">query_stats</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1">Measured Improvement</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Calibrated pre/post sensor data confirming a localized reduction exceeding a weather-normalized corridor baseline.
+          </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between font-label-sm text-label-sm text-on-secondary-container bg-secondary-container/40 px-2 py-1 rounded-lg">
+<span>Proof: Dual-Sensor Drift Corr.</span>
+<span class="font-semibold text-secondary">Atmospheric Delta</span>
+</div>
+</div>
+<!-- Tier 4 -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+<div>
+<div class="flex items-center justify-between mb-2">
+<span class="px-2.5 py-1 rounded-full text-label-sm font-label-sm font-semibold bg-tertiary-fixed text-on-tertiary-fixed">
+              Tier 4 • Transparent
+            </span>
+<span class="material-symbols-outlined text-tertiary text-[20px]">help_center</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1">Inconclusive / No Signal</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Regional wind shear, boundary inversions, or regional agricultural plumes masked localized mitigation; transparently recorded.
+          </p>
+</div>
+<div class="mt-space-md pt-space-xs flex items-center justify-between font-label-sm text-label-sm text-tertiary bg-tertiary-fixed-dim/20 px-2 py-1 rounded-lg">
+<span>Proof: Atmospheric Confounder</span>
+<span class="font-semibold">Telemetry Pending</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Community Summary Dashboard Cards (Bhopal Ward 48) -->
+<section class="w-full max-w-[1280px] mx-auto px-gutter py-space-md">
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm mb-space-lg">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider font-semibold">
+            Ward 48 Performance Aggregation (Nov 15 – Dec 15, 2024)
+          </span>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold">
+            Executive Clean-Air Evidence Matrix
+          </h2>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant font-label-md text-label-md bg-surface-container-low px-3 py-1.5 rounded-full">
+<span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+<span>Calibrated against Paryavaran Parisar BAM-1020</span>
+</div>
+</div>
+<!-- 4 Key Metrics -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-md">
+<!-- Metric 1 -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant mb-space-xs">
+<span class="font-label-md text-label-md uppercase font-semibold">Total Actions Executed</span>
+<span class="material-symbols-outlined text-[20px] text-secondary">assignment_turned_in</span>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-xl text-headline-xl text-primary font-bold">18</span>
+<span class="font-label-md text-label-md text-secondary font-semibold">Interventions</span>
+</div>
+<div class="mt-2 text-on-surface-variant font-body-sm text-body-sm">
+<span class="text-secondary font-semibold">100%</span> physically audited with geotagged timestamps and multi-signoff.
+          </div>
+</div>
+<!-- Metric 2 -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant mb-space-xs">
+<span class="font-label-md text-label-md uppercase font-semibold">Atmospheric Evaluation</span>
+<span class="material-symbols-outlined text-[20px] text-primary">ssid_chart</span>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-xl text-headline-xl text-primary font-bold">7</span>
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Telemetry Runs</span>
+</div>
+<div class="mt-2 text-on-surface-variant font-body-sm text-body-sm flex flex-col gap-0.5">
+<span class="text-secondary font-semibold">3 Measured Micro-Reductions</span>
+<span class="text-tertiary">3 Inconclusive (Boundary Inversion)</span>
+<span class="text-on-surface-variant">1 Baseline Phase</span>
+</div>
+</div>
+<!-- Metric 3 -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant mb-space-xs">
+<span class="font-label-md text-label-md uppercase font-semibold">Localized Net Delta</span>
+<span class="material-symbols-outlined text-[20px] text-secondary">trending_down</span>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-xl text-headline-xl text-secondary font-bold">-24.6</span>
+<span class="font-label-lg text-label-lg text-primary font-semibold">µg/m³ PM10</span>
+</div>
+<div class="mt-2 text-on-surface-variant font-body-sm text-body-sm">
+            Average peak midday drop in verified misting zones.
+            <span class="block text-label-sm text-label-sm text-outline mt-0.5">*Non-generalizable to basin-wide AQI</span>
+</div>
+</div>
+<!-- Metric 4 -->
+<div class="p-space-md rounded-lg bg-surface-container-low flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant mb-space-xs">
+<span class="font-label-md text-label-md uppercase font-semibold">Evidence Integrity</span>
+<span class="material-symbols-outlined text-[20px] text-primary-container">format_image_left</span>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-xl text-headline-xl text-primary font-bold">100%</span>
+<span class="font-label-md text-label-md text-secondary font-semibold">Audit Sign-off</span>
+</div>
+<div class="mt-2 text-on-surface-variant font-body-sm text-body-sm">
+            Geotagged photographic proof and dual-observer log verification completed for all interventions.
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- Deep-Dive Comparative Intervention Case Studies -->
+<section class="w-full max-w-[1280px] mx-auto px-gutter py-space-md space-y-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider font-semibold">
+          Empirical Case Studies
+        </span>
+<h2 class="font-headline-lg text-headline-lg text-primary font-bold">
+          Detailed Intervention Verification Ledgers
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+          Examining granular micro-climates, confounding ambient plumes, and calibrated sensor records.
+        </p>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="px-3 py-1.5 rounded-full bg-surface-container-low text-primary font-label-md text-label-md font-semibold hover:bg-surface-container transition-colors">
+          Filter: All Verifications
+        </button>
+<button class="px-3 py-1.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md hover:bg-surface-container transition-colors">
+          Export CSV Telemetry
+        </button>
+</div>
+</div>
+<!-- Case Study A: MEASURED IMPROVEMENT (With Pre/Post Slider & Uncertainty Band) -->
+<div class="rounded-2xl bg-surface-container-lowest shadow-md overflow-hidden border border-outline-variant/20">
+<!-- Top header bar -->
+<div class="bg-primary text-on-primary px-space-lg py-space-md flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md font-bold uppercase tracking-wider flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+            Tier 3: Measured Atmospheric Improvement
+          </span>
+<span class="px-2.5 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold">Illustrative Demo Data</span>
+</div>
+<div class="font-label-sm text-label-sm text-surface-container-high flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">pin_drop</span>
+          10 Number Market Service Road (900m stretch), Arera Colony
+        </div>
+</div>
+<div class="p-space-lg">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Left Column: Case Narrative & Audit Log -->
+<div class="lg:col-span-5 space-y-space-md">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary font-bold">
+                Twice-Daily Water Sprinkling &amp; Misting Protocol
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                Targeting vehicular road-dust resuspension during dry midday hours along the high-traffic commercial corridor.
+              </p>
+</div>
+<!-- Sensor Telemetry Parameters -->
+<div class="p-space-sm rounded-xl bg-surface-container-low space-y-2">
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase font-semibold">
+                Sensor &amp; Telemetry Setup
+              </div>
+<div class="grid grid-cols-2 gap-2 text-on-surface font-body-sm text-body-sm">
+<div>
+<span class="text-outline text-label-sm block">Localized Node</span>
+<span class="font-semibold text-primary">Node #BPL-048-A</span>
+<span class="text-label-sm block text-on-surface-variant">Calibrated Laser Scattering</span>
+</div>
+<div>
+<span class="text-outline text-label-sm block">Reference Station</span>
+<span class="font-semibold text-primary">MPPCB Paryavaran</span>
+<span class="text-label-sm block text-on-surface-variant">BAM-1020 (1.4 km control)</span>
+</div>
+</div>
+<div class="pt-1 text-on-surface-variant font-label-sm text-label-sm flex flex-wrap gap-x-3 gap-y-1">
+<span>Temp: <strong>24°C</strong></span>
+<span>Humidity: <strong>46%</strong></span>
+<span>Wind: <strong>NW 4.2 km/h</strong></span>
+<span>Window: <strong>Nov 10–24, 2024</strong></span>
+</div>
+</div>
+<!-- Clear Causality Scope Disclaimer -->
+<div class="p-space-sm rounded-xl bg-surface-container-low text-on-surface-variant font-body-sm text-body-sm border-l-4 border-primary">
+<span class="font-semibold text-primary block">Airshed Separation Note:</span>
+            Local micro-corridor reduction does not indicate or prove regional airshed AQI improvement. Regional BAM-1020 baseline reflects broader airshed dynamics.
+          </div>
+<!-- Geotag Photo Card using IMAGE_8 -->
+<div class="relative rounded-xl overflow-hidden shadow-sm h-48 bg-surface-container">
+<img alt="Municipal road sprinkling truck dampening dust on Bhopal road" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBw_fuzOrCRCsgR1-EYtndNi2X_fKZJxtYA2DYWbpdraOTx-rZmLDEut4YUlY2DuL-fpWs9aNYhXm3H-PL76ULPdPwmRz5KwKQaSYVh9wueRI0qpWFKyORaVg_poACjLHqKigu8UeO70J4IrzJcfG0FLTM-eGrfM-xQocLdP-hNPn954rgbuP_UQFb8g5efOwfoogvtHOp3fBv7hXpqx5L41H7l0mhBFw3c7HAYmik"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/30 to-transparent flex flex-col justify-end p-3">
+<div class="flex items-center justify-between text-on-primary font-label-sm text-label-sm">
+<span class="flex items-center gap-1 font-semibold">
+<span class="material-symbols-outlined text-[15px] text-secondary-container">photo_camera</span>
+                  Municipal Dust Suppression Tanker (BMC Unit #MP-04-HE-1922)
+                </span>
+<span class="px-2 py-0.5 rounded bg-primary/70 backdrop-blur-sm">11:34 AM Sprinkling Pass</span>
+</div>
+<span class="text-[11px] text-surface-container-high mt-0.5">Geotagged: 10 No. Market Service Road • Verified by Ward 48 Audit Committee</span>
+</div>
+</div>
+</div>
+<!-- Right Column: Before vs After Data Visualization & Interactive Comparison -->
+<div class="lg:col-span-7 flex flex-col justify-between space-y-space-md">
+<!-- Metric Big Blocks -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm">
+<div class="p-space-sm rounded-xl bg-surface-container-low">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase font-medium">Pre-Misting Peak</span>
+<span class="text-[10px] font-semibold text-on-surface-variant/80 uppercase">Demo</span>
+</div>
+<span class="font-headline-lg text-headline-lg text-error font-bold block mt-1">218</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">µg/m³ PM10 (11:30–14:00)</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container-low">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase font-medium">Active Misting Window</span>
+<span class="text-[10px] font-semibold text-secondary uppercase">Demo</span>
+</div>
+<span class="font-headline-lg text-headline-lg text-secondary font-bold block mt-1">164</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">µg/m³ PM10 during wetting</span>
+</div>
+<div class="p-space-sm rounded-xl bg-secondary-container/40">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-secondary-container block uppercase font-semibold">Localized Net Delta</span>
+<span class="text-[10px] font-bold text-secondary uppercase">Illustrative</span>
+</div>
+<span class="font-headline-lg text-headline-lg text-secondary font-bold block mt-1">-54 µg/m³</span>
+<span class="font-label-sm text-label-sm text-on-secondary-container font-medium">-24.7% corridor suppression</span>
+</div>
+</div>
+<!-- Interactive Chart Card with Slider & Uncertainty Band -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm border border-outline-variant/30 space-y-space-sm">
+<!-- Chart Title & Interactive Mode Switcher -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+<div>
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md text-primary font-bold">PM10 Diurnal Profile Comparison</span>
+<span class="px-2 py-0.5 rounded text-[10px] font-label-sm font-semibold bg-tertiary-fixed text-on-tertiary-fixed">Illustrative Demo Data</span>
+</div>
+<span class="text-[11px] font-label-sm text-on-surface-variant">Comparing Untreated Baseline vs Active Misting run</span>
+</div>
+<!-- Mode Segmented Control -->
+<div class="inline-flex p-1 bg-surface-container-low rounded-xl border border-outline-variant/30 text-label-sm font-label-sm">
+<button class="px-2.5 py-1 rounded-lg font-semibold bg-primary-container text-on-primary transition-all" id="btn-chart-both" onclick="setChartComparisonMode('both')" type="button">Overlay Both</button>
+<button class="px-2.5 py-1 rounded-lg text-on-surface-variant hover:text-on-surface transition-all" id="btn-chart-baseline" onclick="setChartComparisonMode('baseline')" type="button">Baseline Only</button>
+<button class="px-2.5 py-1 rounded-lg text-on-surface-variant hover:text-on-surface transition-all" id="btn-chart-misted" onclick="setChartComparisonMode('misted')" type="button">Active Misting</button>
+</div>
+</div>
+<!-- Slider Comparison Control -->
+<div class="p-2.5 rounded-xl bg-surface-container-low/70 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-label-sm font-label-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary">tune</span>
+<span class="text-primary font-semibold">Pre/Post Blend Slider:</span>
+<span class="text-on-surface-variant" id="slider-label">Post-Execution Focus (100% Treated)</span>
+</div>
+<div class="flex items-center gap-2 w-full sm:w-48">
+<span class="text-[10px] text-outline">Pre</span>
+<input class="w-full accent-secondary cursor-pointer h-1.5 bg-surface-container-highest rounded-lg appearance-none" id="misting-blend-slider" max="100" min="0" oninput="handleSliderChange(this.value)" type="range" value="100"/>
+<span class="text-[10px] text-secondary font-bold">Post</span>
+</div>
+</div>
+<!-- Responsive SVG Chart with Shaded Uncertainty Band -->
+<div class="w-full h-56 relative">
+<svg class="w-full h-full overflow-visible" id="misting-chart-svg" preserveaspectratio="none" viewbox="0 0 600 210">
+<defs>
+<!-- Gradient for uncertainty band -->
+<lineargradient id="uncertaintyGradient" x1="0%" x2="0%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#006c48" stop-opacity="0.22"></stop>
+<stop offset="100%" stop-color="#006c48" stop-opacity="0.04"></stop>
+</lineargradient>
+</defs>
+<!-- Horizontal Grid Lines -->
+<line class="text-surface-container-highest" stroke="currentColor" stroke-dasharray="4" stroke-width="1" x1="40" x2="580" y1="20" y2="20"></line>
+<line class="text-surface-container-highest" stroke="currentColor" stroke-dasharray="4" stroke-width="1" x1="40" x2="580" y1="65" y2="65"></line>
+<line class="text-surface-container-highest" stroke="currentColor" stroke-dasharray="4" stroke-width="1" x1="40" x2="580" y1="110" y2="110"></line>
+<line class="text-surface-container-highest" stroke="currentColor" stroke-dasharray="4" stroke-width="1" x1="40" x2="580" y1="155" y2="155"></line>
+<line class="text-surface-container-highest" stroke="currentColor" stroke-width="1" x1="40" x2="580" y1="180" y2="180"></line>
+<!-- Y-Axis Labels (PM10 µg/m³) -->
+<text class="text-[10px] fill-outline font-label-sm" text-anchor="end" x="34" y="24">240</text>
+<text class="text-[10px] fill-outline font-label-sm" text-anchor="end" x="34" y="69">200</text>
+<text class="text-[10px] fill-outline font-label-sm" text-anchor="end" x="34" y="114">160</text>
+<text class="text-[10px] fill-outline font-label-sm" text-anchor="end" x="34" y="159">120</text>
+<!-- Active Misting Operation Window (11:30 AM to 1:30 PM) -->
+<rect class="text-secondary-container/20" fill="currentColor" height="160" rx="4" width="160" x="220" y="20"></rect>
+<text class="text-[10px] fill-secondary font-label-sm font-semibold uppercase" text-anchor="middle" x="300" y="32">Misting Persistence Window (~90m)</text>
+<!-- Shaded Uncertainty Band (illustrative corridor around misting curve) -->
+<path class="transition-opacity duration-300" d="M 50,118 C 120,113 180,72 220,80 C 240,126 280,134 340,128 C 390,105 440,75 500,78 C 540,88 555,97 570,103 L 570,87 C 555,79 540,68 500,58 C 440,55 390,85 340,108 C 280,110 240,104 220,60 C 180,52 120,97 50,102 Z" fill="url(#uncertaintyGradient)" id="uncertainty-band"></path>
+<!-- Regional Reference Station Line (dashed MPPCB Paryavaran Parisar) -->
+<path class="text-primary/40" d="M 50,92 Q 200,86 300,77 T 570,70" fill="none" id="line-reference" stroke="currentColor" stroke-dasharray="3,3" stroke-width="2"></path>
+<!-- Pre-Misting Baseline Curve (Red/Error tone, stays elevated during midday) -->
+<path class="text-error transition-all duration-300" d="M 50,110 C 120,105 180,60 250,48 C 310,40 380,45 450,55 C 510,70 550,85 570,95" fill="none" id="curve-baseline" stroke="currentColor" stroke-width="2.5"></path>
+<!-- Active Misting Curve (Forest Green tone, suppresses during wetting) -->
+<path class="text-secondary transition-all duration-300" d="M 50,110 C 120,105 180,62 220,70 C 240,115 280,122 340,118 C 390,95 440,65 500,68 C 540,78 555,88 570,95" fill="none" id="curve-misted" stroke="currentColor" stroke-width="3"></path>
+<!-- Markers -->
+<g id="marker-baseline">
+<circle class="fill-error stroke-surface-container-lowest" cx="280" cy="44" r="4" stroke-width="2"></circle>
+<text class="text-[10px] fill-error font-label-sm font-bold" text-anchor="middle" x="280" y="38">218 µg/m³</text>
+</g>
+<g id="marker-misted">
+<circle class="fill-secondary stroke-surface-container-lowest" cx="295" cy="120" r="4" stroke-width="2"></circle>
+<text class="text-[10px] fill-secondary font-label-sm font-bold" text-anchor="middle" x="295" y="138">164 µg/m³</text>
+</g>
+<!-- X-Axis Timestamps -->
+<text class="text-[10px] fill-outline font-label-sm" text-anchor="middle" x="50" y="196">10:00 AM</text>
+<text class="text-[10px] fill-outline font-label-sm" text-anchor="middle" x="180" y="196">11:00 AM</text>
+<text class="text-[10px] fill-outline font-label-sm" text-anchor="middle" x="300" y="196">12:30 PM (Misting)</text>
+<text class="text-[10px] fill-outline font-label-sm" text-anchor="middle" x="420" y="196">02:00 PM (Evaporated)</text>
+<text class="text-[10px] fill-outline font-label-sm" text-anchor="middle" x="550" y="196">03:30 PM</text>
+</svg>
+</div>
+<!-- Chart Legend and Explicit Statistical Limitation Statement -->
+<div class="pt-2 border-t border-surface-container-high flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-label-sm font-label-sm">
+<div class="flex flex-wrap items-center gap-3">
+<span class="flex items-center gap-1 text-on-surface-variant">
+<span class="w-3 h-0.5 bg-error inline-block"></span> Untreated Baseline
+                  </span>
+<span class="flex items-center gap-1 text-on-surface-variant">
+<span class="w-3 h-0.5 bg-secondary inline-block"></span> Active Misting
+                  </span>
+<span class="flex items-center gap-1 text-on-surface-variant">
+<span class="w-3 h-2 bg-secondary/20 inline-block rounded-xs"></span> Uncertainty Band
+                  </span>
+<span class="flex items-center gap-1 text-on-surface-variant">
+<span class="w-3 h-0.5 border-dashed border-b-2 border-primary/50 inline-block"></span> BAM-1020 Control
+                  </span>
+</div>
+<span class="text-[11px] text-tertiary-container font-semibold italic">
+                *Illustrative uncertainty range — not a statistical confidence interval
+              </span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Case Study B: INSUFFICIENT EVIDENCE / INCONCLUSIVE (Noisy Sensor Curve & Limitations) -->
+<div class="rounded-2xl bg-surface-container-lowest shadow-md overflow-hidden border border-outline-variant/20">
+<!-- Top header bar -->
+<div class="bg-tertiary text-on-tertiary px-space-lg py-space-md flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-md text-label-md font-bold uppercase tracking-wider flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-tertiary-container"></span>
+            Tier 4: Inconclusive — Insufficient Evidence of Measurable Improvement
+          </span>
+<span class="px-2.5 py-0.5 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm font-semibold">Illustrative Simulation</span>
+</div>
+<div class="font-label-sm text-label-sm text-tertiary-fixed flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">pin_drop</span>
+          150m Unpaved Shoulder, Sector E-5 Park Perimeter
+        </div>
+</div>
+<div class="p-space-lg">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
+<!-- Left Column: Physical Actions Logged vs Scientific Limiting Realities -->
+<div class="lg:col-span-5 space-y-space-md">
+<div>
+<h3 class="font-headline-md text-headline-md text-primary font-bold">
+                150m Bio-Mulching &amp; Crushed Gravel Surface Layer
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+                Laying heavy organic coarse mulch and crushed gravel to stop vehicle tires from churning fine silt along the school-side park boundary.
+              </p>
+</div>
+<!-- Physical Action Status -->
+<div class="p-space-sm rounded-xl bg-surface-container-low space-y-1.5">
+<div class="flex items-center gap-1.5 font-label-sm text-label-sm uppercase font-semibold text-secondary">
+<span class="material-symbols-outlined text-[18px]">task_alt</span>
+                Physical Civic Action: Fully Verified
+              </div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+<strong>2.4 metric tons</strong> of coarse compost mulch &amp; gravel laid across 150m x 2m road shoulder on Nov 18. Society inspection confirmed ground stabilization.
+              </p>
+</div>
+<!-- Honest Scientific Framing: Lost in Background Fluctuations -->
+<div class="p-space-md rounded-xl bg-error-container/30 space-y-2 border-l-4 border-error">
+<div class="flex items-center gap-1.5 font-label-md text-label-md font-bold text-error">
+<span class="material-symbols-outlined text-[18px]">info</span>
+                Scientific Finding: Local Micro-Signal Lost in Ambient Noise
+              </div>
+<p class="font-body-sm text-body-sm text-on-surface">
+<strong>Why is the telemetry inconclusive?</strong> The localized micro-signal is lost within background fluctuation and winter nocturnal inversion boundary shifts. A shallow thermal boundary layer (&lt;250m) trapped regional biomass heating smoke from the bypass across the entire sector.
+              </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[13px]">
+                Because sensor readings oscillate within the device measurement-noise band (±8 µg/m³), telemetry cannot demonstrate net independent air quality causality during winter calm-wind regimes.
+              </p>
+</div>
+</div>
+<!-- Right Column: High-Frequency Oscillating Sensor Noise Graph -->
+<div class="lg:col-span-7 flex flex-col justify-between space-y-space-md">
+<!-- Statistical Comparison Blocks -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm">
+<div class="p-space-sm rounded-xl bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase font-medium">Pre-Mulch 7-Day Avg</span>
+<span class="font-headline-lg text-headline-lg text-primary font-bold block mt-1">189</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">µg/m³ Local PM10 (Demo)</span>
+</div>
+<div class="p-space-sm rounded-xl bg-surface-container-low">
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase font-medium">Post-Mulch 7-Day Avg</span>
+<span class="font-headline-lg text-headline-lg text-primary font-bold block mt-1">185</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">µg/m³ Local PM10 (Demo)</span>
+</div>
+<div class="p-space-sm rounded-xl bg-tertiary-fixed-dim/30">
+<span class="font-label-sm text-label-sm text-on-tertiary-fixed block uppercase font-semibold">Net Signal Delta</span>
+<span class="font-headline-lg text-headline-lg text-tertiary font-bold block mt-1">-4 µg/m³</span>
+<span class="font-label-sm text-label-sm text-on-tertiary-fixed font-medium">Within Noise Margin (±8 µg/m³)</span>
+</div>
+</div>
+<!-- High Frequency Oscillating Sensor SVG -->
+<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm border border-outline-variant/30 space-y-2">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md text-primary font-bold">High-Frequency Telemetry vs. Baseline Noise Floor</span>
+<span class="px-2 py-0.5 rounded text-[10px] font-label-sm font-semibold bg-tertiary-fixed text-on-tertiary-fixed">Illustrative Simulation / Demo Data</span>
+</div>
+<span class="text-[11px] font-label-sm text-tertiary font-medium">Shaded: Measurement Noise Band (±8 µg/m³)</span>
+</div>
+<!-- Oscillating Line SVG -->
+<div class="w-full h-48 relative">
+<svg class="w-full h-full overflow-visible" preserveaspectratio="none" viewbox="0 0 600 170">
+<!-- Shaded measurement noise band (±8 µg/m³ around 185 baseline) -->
+<rect class="text-tertiary-fixed/30" fill="currentColor" height="50" rx="3" width="530" x="40" y="60"></rect>
+<text class="text-[9px] fill-tertiary-container font-label-sm font-semibold uppercase" text-anchor="end" x="560" y="72">Sensor Noise Band (±8 µg/m³)</text>
+<!-- Grid Lines -->
+<line class="text-surface-container-highest" stroke="currentColor" stroke-dasharray="4" stroke-width="1" x1="40" x2="570" y1="30" y2="30"></line>
+<line class="text-surface-container-highest" stroke="currentColor" stroke-dasharray="4" stroke-width="1" x1="40" x2="570" y1="85" y2="85"></line>
+<line class="text-surface-container-highest" stroke="currentColor" stroke-width="1" x1="40" x2="570" y1="140" y2="140"></line>
+<!-- Y Axis Labels -->
+<text class="text-[10px] fill-outline font-label-sm" text-anchor="end" x="32" y="34">210</text>
+<text class="text-[10px] fill-outline font-label-sm" text-anchor="end" x="32" y="89">185</text>
+<text class="text-[10px] fill-outline font-label-sm" text-anchor="end" x="32" y="144">160</text>
+<!-- Intervention Execution Vertical Mark -->
+<line class="text-secondary" stroke="currentColor" stroke-dasharray="3,3" stroke-width="1.5" x1="270" x2="270" y1="20" y2="140"></line>
+<text class="text-[10px] fill-secondary font-label-sm font-semibold" text-anchor="middle" x="270" y="152">Mulch Laid (Nov 18)</text>
+<!-- Regional MPPCB Reference line (ambient gradual climb) -->
+<path class="text-on-surface-variant/40" d="M 40,95 Q 150,90 270,82 T 420,74 T 570,68" fill="none" stroke="currentColor" stroke-dasharray="4,4" stroke-width="2"></path>
+<!-- High-frequency illustrative fluctuating raw sensor line oscillating around noise floor -->
+<path class="text-tertiary" d="M 40,92 L 60,82 L 80,98 L 100,76 L 120,90 L 140,84 L 160,102 L 180,88 L 200,94 L 220,78 L 240,90 L 260,80 L 280,100 L 300,74 L 320,92 L 340,86 L 360,98 L 380,82 L 400,90 L 420,76 L 440,94 L 460,84 L 480,90 L 500,78 L 520,96 L 540,80 L 570,74" fill="none" stroke="currentColor" stroke-width="2"></path>
+<!-- Running Mean line through the oscillations -->
+<path class="text-primary-container" d="M 40,89 C 140,87 260,86 350,85 C 430,84 500,80 570,76" fill="none" stroke="currentColor" stroke-width="1.5"></path>
+</svg>
+</div>
+<!-- Graph Footer Disclaimers -->
+<div class="pt-1 flex flex-wrap items-center justify-between gap-2 text-label-sm font-label-sm text-on-surface-variant">
+<div class="flex items-center gap-3">
+<span class="flex items-center gap-1">
+<span class="w-3 h-0.5 bg-tertiary inline-block"></span> Raw Oscillating Telemetry
+                  </span>
+<span class="flex items-center gap-1">
+<span class="w-3 h-0.5 bg-primary-container inline-block"></span> Rolling Mean
+                  </span>
+<span class="flex items-center gap-1">
+<span class="w-3 h-0.5 border-dashed border-b-2 border-on-surface-variant/50 inline-block"></span> Regional Reference
+                  </span>
+</div>
+<span class="text-tertiary font-semibold">
+                Atmospheric Signal Lost in Ambient Plumes
+              </span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Case Study C: VERIFIED PHYSICAL ACTION (Measurement in Progress) -->
+<div class="rounded-2xl bg-surface-container-lowest shadow-md overflow-hidden border border-outline-variant/20">
+<!-- Top header bar -->
+<div class="bg-surface-container-highest text-on-surface px-space-lg py-space-md flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="px-3 py-1 rounded-full bg-surface-container text-on-surface font-label-md text-label-md font-bold uppercase tracking-wider flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary animate-ping"></span>
+            Tier 2: Verified Physical Action (Active Telemetry Run)
+          </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">• Baseline Tracking: Day 4 of 14</span>
+</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">pin_drop</span>
+          Metro Pillar 42–49 Construction Dust Barrier &amp; Wet-Wheel Wash Trough
+        </div>
+</div>
+<div class="p-space-lg">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<div class="lg:col-span-6 space-y-space-sm">
+<h3 class="font-headline-md text-headline-md text-primary font-bold">
+              Metro Rail Construction Corridor Dust Abatement Barrier
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Installation of 6m high geotextile dust baffles and a concrete tire-wash basin for heavy excavation vehicles exiting onto the Arera Link Road.
+            </p>
+<div class="grid grid-cols-2 gap-space-sm pt-2">
+<div class="p-space-xs rounded-lg bg-surface-container-low">
+<span class="text-label-sm text-on-surface-variant block">Audited Physical Assets</span>
+<span class="font-headline-sm text-headline-sm text-primary font-semibold">100% Installed</span>
+<span class="text-label-sm text-on-surface-variant block">180m screening + wash pit</span>
+</div>
+<div class="p-space-xs rounded-lg bg-surface-container-low">
+<span class="text-label-sm text-on-surface-variant block">Monitoring Progress</span>
+<span class="font-headline-sm text-headline-sm text-secondary font-semibold">Day 4 of 14</span>
+<span class="text-label-sm text-on-surface-variant block">288 sensor samples logged</span>
+</div>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-label-sm pt-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">badge</span>
+<span>Witnesses: Municipal Field Inspection Team &amp; Ward 48 Civic Observer</span>
+</div>
+</div>
+<!-- Right column: Progress indicator & Sensor Telemetry Feed -->
+<div class="lg:col-span-6 p-space-md rounded-xl bg-surface-container-low space-y-space-sm">
+<div class="flex items-center justify-between text-on-surface font-label-md text-label-md font-semibold">
+<span>Telemetry Calibration &amp; Stabilization Cycle</span>
+<span class="text-secondary font-bold">28% Complete</span>
+</div>
+<!-- Progress bar -->
+<div class="w-full h-2.5 rounded-full bg-surface-container-highest overflow-hidden">
+<div class="h-full bg-secondary rounded-full transition-all duration-500" style="width: 28.5%;"></div>
+</div>
+<div class="grid grid-cols-3 gap-2 pt-1 text-center">
+<div class="p-2 rounded bg-surface-container-lowest shadow-sm">
+<span class="text-label-sm text-on-surface-variant block">Day 1–4</span>
+<span class="font-label-sm text-label-sm font-bold text-primary">Baseline Settling</span>
+<span class="text-[10px] text-secondary">✓ Verified</span>
+</div>
+<div class="p-2 rounded bg-surface-container-lowest shadow-sm">
+<span class="text-label-sm text-on-surface-variant block">Day 5–10</span>
+<span class="font-label-sm text-label-sm font-bold text-on-surface-variant">Delta Tracking</span>
+<span class="text-[10px] text-outline">Active</span>
+</div>
+<div class="p-2 rounded bg-surface-container-lowest shadow-sm">
+<span class="text-label-sm text-on-surface-variant block">Day 11–14</span>
+<span class="font-label-sm text-label-sm font-bold text-outline">Weather Cross-Corr.</span>
+<span class="text-[10px] text-outline">Scheduled</span>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center pt-1">
+              Preliminary empirical audit report scheduled for release following stabilization on <strong>Dec 22, 2024</strong>.
+            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Open Data Compliance & Methodology Box -->
+<section class="w-full max-w-[1280px] mx-auto px-gutter py-space-lg">
+<div class="p-space-lg rounded-2xl bg-surface-container-low shadow-sm">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-center">
+<div class="lg:col-span-8 space-y-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[24px]">verified</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider">
+              Scientific Transparency &amp; Open Standards
+            </span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary font-bold">
+            CPCB / MPPCB Open Data Standard &amp; Calibration Protocol
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            All localized low-cost optical particulate monitors are calibrated using continuous dynamic linear regression against MPPCB Beta Attenuation Monitors (BAM-1020). Baseline offsets are normalized hourly for relative humidity (k-factor hygroscopic growth correction according to CPCB Technical Guidelines for Continuous Ambient Air Quality Monitoring).
+          </p>
+<div class="flex flex-wrap gap-space-md pt-1 font-label-sm text-label-sm text-on-surface-variant">
+<span class="flex items-center gap-1 font-semibold text-primary">
+<span class="material-symbols-outlined text-[16px] text-secondary">code</span>
+              Calibration Curve: PM10_corr = 0.88 * PM10_raw - (0.003 * RH²)
+            </span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-secondary">database</span>
+              Hourly Sync: MPPCB Paryavaran Parisar Station
+            </span>
+</div>
+</div>
+<div class="lg:col-span-4 flex flex-col gap-space-sm">
+<a class="w-full py-2.5 px-4 rounded-xl bg-primary text-on-primary font-label-md text-label-md font-semibold flex items-center justify-center gap-2 hover:bg-primary-container shadow-sm transition-all text-center" href="#">
+<span class="material-symbols-outlined text-[18px]">terminal</span>
+<span>Access Raw GitHub Telemetry API</span>
+</a>
+<a class="w-full py-2.5 px-4 rounded-xl bg-surface-container-lowest text-primary font-label-md text-label-md font-semibold flex items-center justify-center gap-2 hover:bg-surface-container-high border border-outline-variant/30 shadow-sm transition-all text-center" href="#">
+<span class="material-symbols-outlined text-[18px]">menu_book</span>
+<span>Read Peer-Review Whitepaper</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Interactive Logic for Slider, Filter Buttons & Comparison Modes -->
+<script>
+    function setChartComparisonMode(mode) {
+      const btnBoth = document.getElementById('btn-chart-both');
+      const btnBaseline = document.getElementById('btn-chart-baseline');
+      const btnMisted = document.getElementById('btn-chart-misted');
+      const baselineCurve = document.getElementById('curve-baseline');
+      const mistedCurve = document.getElementById('curve-misted');
+      const uncertaintyBand = document.getElementById('uncertainty-band');
+      const markerBaseline = document.getElementById('marker-baseline');
+      const markerMisted = document.getElementById('marker-misted');
+
+      const activeClass = 'px-2.5 py-1 rounded-lg font-semibold bg-primary-container text-on-primary transition-all';
+      const inactiveClass = 'px-2.5 py-1 rounded-lg text-on-surface-variant hover:text-on-surface transition-all';
+
+      btnBoth.className = inactiveClass;
+      btnBaseline.className = inactiveClass;
+      btnMisted.className = inactiveClass;
+
+      if (mode === 'both') {
+        btnBoth.className = activeClass;
+        baselineCurve.style.opacity = '1';
+        mistedCurve.style.opacity = '1';
+        uncertaintyBand.style.opacity = '1';
+        markerBaseline.style.opacity = '1';
+        markerMisted.style.opacity = '1';
+      } else if (mode === 'baseline') {
+        btnBaseline.className = activeClass;
+        baselineCurve.style.opacity = '1';
+        mistedCurve.style.opacity = '0.15';
+        uncertaintyBand.style.opacity = '0.1';
+        markerBaseline.style.opacity = '1';
+        markerMisted.style.opacity = '0.1';
+      } else if (mode === 'misted') {
+        btnMisted.className = activeClass;
+        baselineCurve.style.opacity = '0.15';
+        mistedCurve.style.opacity = '1';
+        uncertaintyBand.style.opacity = '1';
+        markerBaseline.style.opacity = '0.1';
+        markerMisted.style.opacity = '1';
+      }
+    }
+
+    function handleSliderChange(val) {
+      const baselineCurve = document.getElementById('curve-baseline');
+      const mistedCurve = document.getElementById('curve-misted');
+      const uncertaintyBand = document.getElementById('uncertainty-band');
+      const sliderLabel = document.getElementById('slider-label');
+
+      const factor = val / 100;
+      baselineCurve.style.opacity = (1 - factor * 0.75).toString();
+      mistedCurve.style.opacity = (0.2 + factor * 0.8).toString();
+      uncertaintyBand.style.opacity = (0.15 + factor * 0.85).toString();
+
+      if (val < 25) {
+        sliderLabel.textContent = 'Pre-Misting Baseline Focus (' + (100 - val) + '% Untreated)';
+      } else if (val > 75) {
+        sliderLabel.textContent = 'Active Misting Focus (' + val + '% Wetting Run)';
+      } else {
+        sliderLabel.textContent = 'Equi-weighted Comparative View (' + val + '%)';
+      }
+    }
+
+    (function initTabs() {
+      const btn30d = document.getElementById('btn-period-30d');
+      const btnInversion = document.getElementById('btn-period-inversion');
+
+      if (btn30d && btnInversion) {
+        btn30d.addEventListener('click', () => {
+          btn30d.className = 'px-3 py-1.5 rounded-full bg-primary-container text-on-primary font-label-md text-label-md font-semibold shadow-sm transition-all';
+          btnInversion.className = 'px-3 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all';
+        });
+
+        btnInversion.addEventListener('click', () => {
+          btnInversion.className = 'px-3 py-1.5 rounded-full bg-primary-container text-on-primary font-label-md text-label-md font-semibold shadow-sm transition-all';
+          btn30d.className = 'px-3 py-1.5 rounded-full text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all';
+        });
+      }
+    })();
+  </script>
+</div></main><footer class="w-full bg-surface-container-low mt-space-xl py-space-xl"><div class="w-full max-w-[1280px] mx-auto px-gutter flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex flex-col gap-1 text-center md:text-left"><div class="flex items-center justify-center md:justify-start gap-space-xs"><span class="font-label-md text-label-md text-primary font-bold">BreatheWise MP</span><span class="w-1.5 h-1.5 rounded-full bg-secondary inline-block"></span><span class="font-label-sm text-label-sm text-on-surface-variant">Bhopal Clean Air Pilot v1.0</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">Empowering families, societies, and ward committees with real-time breathable data intelligence.</p></div><div class="flex flex-wrap items-center justify-center gap-space-md font-label-md text-label-md text-on-surface-variant"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-secondary">verified_user</span> CPCB / MPPCB Open Data Standard</span><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-secondary">lock</span> Privacy &amp; Consent First</span><span class="text-outline-variant">•</span><span>© 2024 BreatheWise Foundation</span></div></div></footer></body></html>

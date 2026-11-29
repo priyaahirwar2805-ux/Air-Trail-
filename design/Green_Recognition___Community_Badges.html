@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>BreatheWise - AI Family &amp; Community Clean-Air Assistant</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"tertiary":"#322400","on-primary-fixed-variant":"#274e3d","surface-dim":"#d0daf0","surface-variant":"#d9e3f9","on-error":"#ffffff","inverse-surface":"#273141","error":"#ba1a1a","outline-variant":"#c1c8c2","on-secondary":"#ffffff","on-primary-container":"#86af99","surface-container-highest":"#d9e3f9","on-secondary-fixed-variant":"#005235","on-primary-fixed":"#002114","surface-container-lowest":"#ffffff","secondary-container":"#92f7c3","on-tertiary":"#ffffff","primary-fixed-dim":"#a5d0b9","outline":"#717973","primary-container":"#1b4332","inverse-on-surface":"#ebf1ff","on-error-container":"#93000a","secondary-fixed":"#92f7c3","on-primary":"#ffffff","tertiary-fixed":"#ffdf96","surface-container":"#e7eeff","inverse-primary":"#a5d0b9","surface-container-high":"#dee8ff","tertiary-fixed-dim":"#e7c268","surface-container-low":"#f0f3ff","on-secondary-container":"#00734d","on-surface":"#121c2c","on-tertiary-fixed":"#251a00","surface-tint":"#3f6653","background":"#f9f9ff","on-background":"#121c2c","error-container":"#ffdad6","on-secondary-fixed":"#002113","surface-bright":"#f9f9ff","on-tertiary-container":"#c4a24c","surface":"#f9f9ff","primary":"#012d1d","on-tertiary-fixed-variant":"#5a4400","secondary":"#006c48","secondary-fixed-dim":"#75daa8","primary-fixed":"#c1ecd4","on-surface-variant":"#414844","tertiary-container":"#4c3900"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-xs":"0.25rem","gutter":"1.5rem","space-sm":"0.5rem","space-lg":"1.5rem","margin":"2rem","margin-sm":"1rem","gutter-sm":"1rem","space-md":"1rem","space-xl":"2.5rem"},"fontFamily":{"display-lg-mobile":["Plus Jakarta Sans"],"label-sm":["Space Grotesk"],"headline-lg":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"display-lg":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"headline-xl":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"label-lg":["Space Grotesk"],"label-md":["Space Grotesk"],"headline-md":["Plus Jakarta Sans"],"headline-xl-mobile":["Plus Jakarta Sans"]},"fontSize":{"display-lg-mobile":["38px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.05em","fontWeight":"500"}],"headline-lg":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"400"}],"display-lg":["56px",{"lineHeight":"64px","letterSpacing":"-0.03em","fontWeight":"700"}],"body-sm":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"headline-sm":["18px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"600"}],"headline-xl":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-md":["16px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"18px","letterSpacing":"0.04em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.03em","fontWeight":"500"}],"headline-md":["22px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"600"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"700"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(27,67,50,0.05)]"><div class="h-20 w-full max-w-[1280px] mx-auto px-gutter flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md"><img alt="BreatheWise Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDCdbZqCO7G-jaLmM2E2V3Vs1Z7p7HeBIlAsczshnZ1iUE1fIedfyvBOhqNsWNKHjEBzx0szkbJ3Q_V9LymN0nlc0mQYWD54BHs0gZrNTE59jxsslgYJEtS4NaaI8ilHh3-AZlP9sxu-pM5pAnsaknbyzFo3bV7bAqWWXgISBkr7AjrxCv-8ODtrHCrhgje0x4Kr6LFg4jGBjztdaPRUXJmWkYC9VAFONf92ue-ljMI"/><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-primary tracking-tight">BreatheWise</span><span class="font-label-sm text-label-sm text-on-secondary-container bg-secondary-container/50 px-space-xs py-0.5 rounded-full uppercase">Bhopal Pilot</span></div><span class="hidden lg:inline-block font-label-sm text-label-sm text-on-surface-variant">Breathe Better. Live Smarter.</span></div></div><div class="hidden xl:flex items-center gap-space-sm bg-surface-container-lowest px-space-md py-space-xs rounded-full shadow-[0_2px_6px_rgba(27,67,50,0.04)]"><span class="material-symbols-outlined text-secondary text-[18px]">location_on</span><div class="flex flex-col"><span class="font-label-md text-label-md text-primary font-semibold">Arera Colony / TT Nagar, Bhopal</span><span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-secondary inline-block animate-pulse"></span>MPPCB Station • 1.4 km away • 18 min ago</span></div></div><nav class="hidden md:flex items-center gap-space-xs bg-surface-container-low p-1.5 rounded-full" data-active-classes="bg-primary-container text-on-primary font-semibold shadow-[0_2px_8px_rgba(27,67,50,0.12)]"><a class="px-space-md py-2 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="airview-dashboard" href="#">AirView Dashboard</a><a class="px-space-md py-2 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="breatheplan-ai" href="#">BreathePlan AI</a><a class="px-space-md py-2 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="report-issue" href="#">Report Issue</a><a class="px-space-md py-2 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="community-action-board" href="#">Community Action</a><a class="px-space-md py-2 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="impactproof" href="#">ImpactProof</a><a class="px-space-md py-2 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="green-recognition" href="#">Recognition</a></nav><div class="flex items-center gap-space-sm"><button aria-label="AQI Caution Trigger" class="flex items-center gap-1 bg-surface-container-low px-2 py-1 rounded-full text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[18px] text-tertiary-container">notifications_active</span><span class="hidden 2xl:inline font-label-sm text-label-sm text-on-tertiary-container font-semibold">Advisory Active</span></button><div class="flex items-center bg-surface-container-low rounded-full p-0.5 text-on-surface-variant font-label-sm text-label-sm"><button class="px-2 py-1 rounded-full bg-surface-container-lowest text-primary font-bold shadow-[0_1px_3px_rgba(0,0,0,0.06)]" type="button">EN</button><button class="px-2 py-1 rounded-full text-on-surface-variant hover:text-on-surface" type="button">हिन्दी</button></div><button aria-label="Notifications" class="w-8 h-8 rounded-full flex items-center justify-center bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span></button><div class="flex items-center gap-space-sm pl-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-secondary-container" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBmBXjiirud98EsYtbh1AdZ9dKT6ZADPjzzjWcE9-d2XH4WeZJBao8V5GvZ6hncXkkdGrYWTOVEH9MActWLWbbwlDXranEO03a9H0E0ydnFfgEwMOJvWotwbl7YToYODhQ7I6lB7O3daNgSzkW3qVoeCaQrT6uXFOcohGBgDB8NfMCnBHdtIeheU1_YWXVjLhKjSAjmE2dUqQuzTdsEXt8itv_B_ec_vUsETF-9fs"/><div class="hidden lg:flex flex-col"><span class="font-label-md text-label-md text-primary font-semibold leading-tight">Priya Sharma</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-tight">Society Lead</span></div></div></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full">
+<!-- Interactive Script for Filtering, Tabs & Feedback States -->
+<script>
+    function switchBadgeTab(category) {
+      const familyBadges = document.getElementById('badges-family');
+      const societyBadges = document.getElementById('badges-society');
+      const tabFamily = document.getElementById('tab-btn-family');
+      const tabSociety = document.getElementById('tab-btn-society');
+
+      if (category === 'family') {
+        familyBadges.classList.remove('hidden');
+        societyBadges.classList.add('hidden');
+        tabFamily.className = 'px-space-md py-2.5 rounded-full font-label-md text-label-md bg-primary text-on-primary shadow-sm transition-all flex items-center gap-2 cursor-pointer';
+        tabSociety.className = 'px-space-md py-2.5 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all flex items-center gap-2 cursor-pointer';
+      } else {
+        familyBadges.classList.add('hidden');
+        societyBadges.classList.remove('hidden');
+        tabFamily.className = 'px-space-md py-2.5 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all flex items-center gap-2 cursor-pointer';
+        tabSociety.className = 'px-space-md py-2.5 rounded-full font-label-md text-label-md bg-primary text-on-primary shadow-sm transition-all flex items-center gap-2 cursor-pointer';
+      }
+    }
+
+    function copyShareLink() {
+      const btn = document.getElementById('copy-share-btn');
+      const originalText = btn.innerHTML;
+      btn.innerHTML = '<span class="material-symbols-outlined text-[18px] text-secondary">check_circle</span> Copied to Clipboard!';
+      setTimeout(() => {
+        btn.innerHTML = originalText;
+      }, 2400);
+    }
+  </script>
+<!-- 1. Header & Context Banner -->
+<section class="w-full max-w-[1280px] mx-auto px-gutter pt-8 pb-6">
+<div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-6 border-b border-outline-variant/30">
+<div class="flex flex-col max-w-3xl">
+<div class="flex flex-wrap items-center gap-space-xs mb-3">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-container/40 text-on-secondary-container font-label-sm text-label-sm uppercase tracking-wider font-semibold">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+            HONEST CIVIC STEWARDSHIP • हरित सम्मान
+          </span>
+<span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-secondary">verified</span>
+            Zero Pseudoscience Guarantee
+          </span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-primary tracking-tight mb-2">
+          Green Recognition &amp; Proof Badges
+        </h1>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+          Celebrating verifiable residential vigilance, geotagged roadside dust abatement, and transparent clean-air stewardship across Bhopal Ward 48. We honor concrete human effort and micro-sensor telemetry—never simulated carbon offsets or unproven claims.
+        </p>
+</div>
+<!-- Action Bar -->
+<div class="flex flex-wrap items-center gap-3">
+<div class="relative inline-block">
+<select class="appearance-none bg-surface-container-lowest text-primary font-label-md text-label-md font-semibold px-4 py-2.5 pr-9 rounded-full shadow-sm cursor-pointer border border-outline-variant/40 focus:outline-none focus:ring-2 focus:ring-secondary/40">
+<option>December 2024 Cycle (Active)</option>
+<option>November 2024 Audit</option>
+<option>October 2024 Post-Monsoon</option>
+</select>
+<span class="material-symbols-outlined pointer-events-none absolute right-3 top-2.5 text-on-surface-variant text-[18px]">expand_more</span>
+</div>
+<button class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-surface-container-low text-primary font-label-md text-label-md font-semibold hover:bg-surface-container transition-all shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary">picture_as_pdf</span>
+          Society Certificate (PDF)
+        </button>
+<button class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-primary text-on-primary font-label-md text-label-md font-semibold hover:bg-primary-container transition-all shadow-sm" id="copy-share-btn" onclick="copyShareLink()" type="button">
+<span class="material-symbols-outlined text-[18px]">share</span>
+          Share Progress Snapshot
+        </button>
+</div>
+</div>
+</section>
+<!-- 2. Community Milestone Hero / Ward 48 Honor Roll -->
+<section class="w-full max-w-[1280px] mx-auto px-gutter py-4">
+<div class="bg-surface-container-lowest rounded-2xl shadow-md p-6 lg:p-8 relative overflow-hidden">
+<!-- Ambient Backing Glow (Organic Forest Gradient) -->
+<div class="absolute -right-24 -top-24 w-96 h-96 rounded-full bg-gradient-to-br from-secondary-container/30 via-surface-container-low/20 to-transparent blur-3xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col gap-6">
+<!-- Top Title Row with Pilot Location -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+<div class="flex items-center gap-3.5">
+<div class="w-12 h-12 rounded-xl bg-primary flex items-center justify-center text-on-primary shadow-sm">
+<span class="material-symbols-outlined text-[28px]">shield_with_heart</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md text-secondary font-bold uppercase tracking-wider">Ward 48 Civic Vanguard</span>
+<span class="text-outline-variant">•</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Bhopal Municipal Corporation Pilot</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary">
+                Gulmohar &amp; Arera Colony Clean Air Cluster
+              </h2>
+</div>
+</div>
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-surface-container-high/60">
+<span class="material-symbols-outlined text-[20px] text-tertiary-container animate-pulse" style="font-variation-settings: 'FILL' 1;">workspace_premium</span>
+<span class="font-label-md text-label-md text-primary font-bold">Gold Tier Civic Vanguard</span>
+<span class="text-outline-variant">•</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">92 Days Continuous Vigilance</span>
+</div>
+</div>
+<!-- 5-Column Verifiable Proof Metrics -->
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3 pt-4">
+<!-- Metric 1 -->
+<div class="bg-surface-container-low p-4 rounded-xl flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant mb-1">
+<span class="font-label-sm text-label-sm uppercase font-semibold">Active Residents</span>
+<span class="material-symbols-outlined text-[18px] text-secondary">family_restroom</span>
+</div>
+<div class="font-headline-lg text-headline-lg text-primary font-bold">142</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[13px] leading-tight mt-1">
+              Participating families logging diurnal ventilation schedules
+            </p>
+</div>
+<!-- Metric 2 -->
+<div class="bg-surface-container-low p-4 rounded-xl flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant mb-1">
+<span class="font-label-sm text-label-sm uppercase font-semibold">Physical Tasks</span>
+<span class="material-symbols-outlined text-[18px] text-secondary">task_alt</span>
+</div>
+<div class="font-headline-lg text-headline-lg text-primary font-bold">38</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[13px] leading-tight mt-1">
+              Geotagged dust mitigation audits inspected by RWA leads
+            </p>
+</div>
+<!-- Metric 3 -->
+<div class="bg-surface-container-low p-4 rounded-xl flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant mb-1">
+<span class="font-label-sm text-label-sm uppercase font-semibold">Recycled Water</span>
+<span class="material-symbols-outlined text-[18px] text-secondary">water_drop</span>
+</div>
+<div class="font-headline-lg text-headline-lg text-primary font-bold">2,480 L</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[13px] leading-tight mt-1">
+              Non-potable STP treated water misted on arterial road shoulders
+            </p>
+</div>
+<!-- Metric 4 -->
+<div class="bg-surface-container-low p-4 rounded-xl flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant mb-1">
+<span class="font-label-sm text-label-sm uppercase font-semibold">Micro-Reductions</span>
+<span class="material-symbols-outlined text-[18px] text-secondary">insights</span>
+</div>
+<div class="font-headline-lg text-headline-lg text-primary font-bold">3 Events</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[13px] leading-tight mt-1">
+              Calibrated BAM-1020 correlated PM2.5 dips post-misting
+            </p>
+</div>
+<!-- Metric 5 -->
+<div class="col-span-2 md:col-span-3 lg:col-span-1 bg-surface-container p-4 rounded-xl flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant mb-1">
+<span class="font-label-sm text-label-sm uppercase font-semibold text-secondary font-bold">Audit Ledger</span>
+<span class="material-symbols-outlined text-[18px] text-secondary">verified_user</span>
+</div>
+<div class="font-headline-lg text-headline-lg text-primary font-bold">100%</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[13px] leading-tight mt-1">
+              Zero synthetic carbon offsets; all records public on MPPCB node
+            </p>
+</div>
+</div>
+<!-- Rigor Disclaimer Banner -->
+<div class="flex items-start gap-3 p-3.5 bg-surface-container-low rounded-xl text-on-surface-variant text-body-sm">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5">info</span>
+<div>
+<span class="font-semibold text-primary">Scientific Transparency Note:</span> Atmospheric inversion during central India winters prevents artificial claims of "purifying city atmosphere." BreatheWise strictly scores verifiable boundary actions: resuspension stoppage, dust dampening, and personal exposure reduction within Ward 48.
+          </div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. Dual Badging System (Categorized & Clearly Defined) -->
+<section class="w-full max-w-[1280px] mx-auto px-gutter py-8">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-secondary">Certified Proof Matrix</span>
+<span class="text-outline-variant">•</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">2 Distinct Tiers of Verification</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary">
+          Civic Accomplishments &amp; Verified Badges
+        </h2>
+</div>
+<!-- Segmented Category Switcher -->
+<div class="inline-flex p-1 bg-surface-container-low rounded-full self-start md:self-auto">
+<button class="px-space-md py-2.5 rounded-full font-label-md text-label-md bg-primary text-on-primary shadow-sm transition-all flex items-center gap-2 cursor-pointer" id="tab-btn-family" onclick="switchBadgeTab('family')">
+<span class="material-symbols-outlined text-[18px]">family_home</span>
+          Family &amp; Resident Badges (4 Earned)
+        </button>
+<button class="px-space-md py-2.5 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all flex items-center gap-2 cursor-pointer" id="tab-btn-society" onclick="switchBadgeTab('society')">
+<span class="material-symbols-outlined text-[18px]">domain</span>
+          Society &amp; RWA Honors (4 Verified)
+        </button>
+</div>
+</div>
+<!-- Section A: Resident & Family Badges Container -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 transition-all" id="badges-family">
+<!-- Badge 1: Clean Morning Steward -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between relative group">
+<div>
+<div class="flex items-start justify-between gap-3 mb-4">
+<div class="w-14 h-14 rounded-2xl bg-secondary-container/40 flex items-center justify-center text-primary group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[32px] text-secondary" style="font-variation-settings: 'FILL' 1;">wb_sunny</span>
+</div>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-secondary-container/30 text-on-secondary-container font-semibold uppercase">
+              Awarded: Nov 28
+            </span>
+</div>
+<div class="flex items-center gap-1.5 mb-1 text-secondary font-label-sm text-label-sm font-semibold uppercase">
+<span class="material-symbols-outlined text-[14px]">search_off</span> Diurnal Rhythm Optimizer
+          </div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">
+            Clean Morning Steward
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+            Shifted 30+ morning ventilation routines away from dangerous 7:00 AM surface inversions to the optimal 1:30 PM solar boundary dispersion window.
+          </p>
+</div>
+<div class="pt-4 border-t border-surface-container">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant">
+<span>Household: Sharma Family (E-7 Arera)</span>
+<span class="text-secondary font-bold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> 34/30 Days Verified
+            </span>
+</div>
+</div>
+</div>
+<!-- Badge 2: First-Witness Sentry -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between relative group">
+<div>
+<div class="flex items-start justify-between gap-3 mb-4">
+<div class="w-14 h-14 rounded-2xl bg-surface-container-high flex items-center justify-center text-primary group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[32px] text-primary" style="font-variation-settings: 'FILL' 1;">mic</span>
+</div>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-surface-container text-primary font-semibold uppercase">
+              Awarded: Dec 04
+            </span>
+</div>
+<div class="flex items-center gap-1.5 mb-1 text-secondary font-label-sm text-label-sm font-semibold uppercase">
+<span class="material-symbols-outlined text-[14px]">pin_drop</span> Hyper-Local Vigilance
+          </div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">
+            First-Witness Sentry
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+            Logged 5+ high-fidelity geotagged reports with descriptive voice memos capturing localized road-cut dust, directly triggering BMC municipal misting deployments.
+          </p>
+</div>
+<div class="pt-4 border-t border-surface-container">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant">
+<span>Audit: BMC Ward Office Ack #882</span>
+<span class="text-secondary font-bold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> 6 Dispatched
+            </span>
+</div>
+</div>
+</div>
+<!-- Badge 3: Zero-Resuspension Household -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between relative group">
+<div>
+<div class="flex items-start justify-between gap-3 mb-4">
+<div class="w-14 h-14 rounded-2xl bg-primary flex items-center justify-center text-on-primary group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[32px]">cleaning_services</span>
+</div>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-primary-container text-on-primary font-semibold uppercase">
+              Awarded: Dec 11
+            </span>
+</div>
+<div class="flex items-center gap-1.5 mb-1 text-secondary font-label-sm text-label-sm font-semibold uppercase">
+<span class="material-symbols-outlined text-[14px]">verified</span> Micro-Dust Prevention
+          </div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">
+            Zero-Resuspension Household
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+            Replaced dry sweepers with damp microfiber mopping across indoor and entryway zones, alongside zero personal vehicle idling during hazardous morning air alerts.
+          </p>
+</div>
+<div class="pt-4 border-t border-surface-container">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant">
+<span>Self-Attested + Sensor Correlation</span>
+<span class="text-secondary font-bold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> 100% Compliance
+            </span>
+</div>
+</div>
+</div>
+<!-- Badge 4: Consensus Builder -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between relative group">
+<div>
+<div class="flex items-start justify-between gap-3 mb-4">
+<div class="w-14 h-14 rounded-2xl bg-tertiary-fixed flex items-center justify-center text-tertiary group-hover:scale-105 transition-transform">
+<span class="material-symbols-outlined text-[32px]">how_to_vote</span>
+</div>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-tertiary-fixed-dim/40 text-tertiary font-semibold uppercase">
+              Awarded: Dec 16
+            </span>
+</div>
+<div class="flex items-center gap-1.5 mb-1 text-tertiary-container font-label-sm text-label-sm font-semibold uppercase">
+<span class="material-symbols-outlined text-[14px]">groups</span> Participatory Governance
+          </div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">
+            Consensus Builder
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+            Cast verified votes on 12 community clean-air action proposals to unlock Ward 48 emergency contingency funds for shoulder graveling.
+          </p>
+</div>
+<div class="pt-4 border-t border-surface-container">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant">
+<span>Society Quorum Unlocked</span>
+<span class="text-secondary font-bold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">check_circle</span> 12/12 Proposals
+            </span>
+</div>
+</div>
+</div>
+<!-- Badge 5: In Progress / Locked -->
+<div class="bg-surface-container-lowest/80 p-6 rounded-2xl shadow-sm border border-dashed border-outline-variant/60 flex flex-col justify-between relative">
+<div>
+<div class="flex items-start justify-between gap-3 mb-4">
+<div class="w-14 h-14 rounded-2xl bg-surface-container flex items-center justify-center text-on-surface-variant">
+<span class="material-symbols-outlined text-[32px]">sensors</span>
+</div>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-semibold uppercase flex items-center gap-1">
+<span class="material-symbols-outlined text-[12px] text-tertiary-container">timelapse</span> In Progress
+            </span>
+</div>
+<div class="flex items-center gap-1.5 mb-1 text-on-surface-variant font-label-sm text-label-sm font-semibold uppercase">
+<span class="material-symbols-outlined text-[14px]">tune</span> Hardware Telemetry
+          </div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">
+            Society Sensor Host
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+            Hosting an ambient laser PM sensor with 99.2% uptime and solar micro-battery back-up, feeding Ward 48 open-access real-time data feeds.
+          </p>
+</div>
+<div class="pt-4 border-t border-surface-container">
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant font-medium">
+<span>Dual-Sensor Calibration</span>
+<span class="font-bold text-primary">78% • 5 Days Remaining</span>
+</div>
+<div class="w-full bg-surface-container h-2 rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full transition-all" style="width: 78%;"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Badge 6: Guide / How to Earn Card -->
+<div class="bg-gradient-to-br from-surface-container-low to-surface-container p-6 rounded-2xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 rounded-xl bg-primary-container text-on-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined text-[24px]">psychology_alt</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">
+            Earn Next: Night Air Guardian
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">
+            Seal bedroom balcony sliding cracks and verify indoor PM2.5 levels remain below 35 µg/m³ during Bhopal's 9 PM thermal boundary drop.
+          </p>
+</div>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md text-secondary font-bold hover:underline" href="#">
+          View Step-by-Step Guide <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Section B: Society & RWA Honors Container (Initially Hidden, toggled by JS) -->
+<div class="hidden grid grid-cols-1 md:grid-cols-2 gap-6 transition-all" id="badges-society">
+<!-- Honor 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm flex flex-col md:flex-row gap-6 items-start">
+<div class="w-16 h-16 rounded-2xl bg-secondary-container/50 flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined text-[36px]" style="font-variation-settings: 'FILL' 1;">fence</span>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-secondary-container/40 text-on-secondary-container font-semibold uppercase">Ward 48 Milestone</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Audited by MPPCB Citizen Cell</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-1">
+              150m Dust Buffer Shield
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-3">
+              Complete stabilization of unpaved road shoulder behind 10 Number Market with bio-mulch and dense river gravel. Prevented vehicular tire dust resuspension across high pedestrian zones.
+            </p>
+</div>
+<div class="p-3 bg-surface-container-low rounded-xl flex items-center justify-between text-body-sm">
+<span class="text-on-surface-variant">Lead Entity: <strong class="text-primary font-semibold">Arera Colony RWA Sector E</strong></span>
+<span class="font-label-md text-label-md text-secondary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">verified</span> 3-Party Audit Signed
+            </span>
+</div>
+</div>
+</div>
+<!-- Honor 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm flex flex-col md:flex-row gap-6 items-start">
+<div class="w-16 h-16 rounded-2xl bg-surface-container-high flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[36px]" style="font-variation-settings: 'FILL' 1;">water_drop</span>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container text-primary font-semibold uppercase">Operational Consistency</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">35 Days Consecutive</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-1">
+              Continuous Misting Vigilance
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-3">
+              Coordinated twice-daily wet spraying operations using 100% recycled STP water along the heavy-traffic Gulmohar Link Road during 10:00 AM and 5:30 PM peak resuspension hours.
+            </p>
+</div>
+<div class="p-3 bg-surface-container-low rounded-xl flex items-center justify-between text-body-sm">
+<span class="text-on-surface-variant">Coordination: <strong class="text-primary font-semibold">BMC Ward 48 Sanitation Depot</strong></span>
+<span class="font-label-md text-label-md text-secondary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">verified</span> 2,480 Liters Recycled
+            </span>
+</div>
+</div>
+</div>
+<!-- Honor 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm flex flex-col md:flex-row gap-6 items-start">
+<div class="w-16 h-16 rounded-2xl bg-tertiary-fixed flex items-center justify-center text-tertiary shrink-0">
+<span class="material-symbols-outlined text-[36px]" style="font-variation-settings: 'FILL' 1;">construction</span>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-tertiary-fixed-dim/50 text-tertiary font-semibold uppercase">Enforcement Action</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Metro Pillar 42-49 Zone</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-1">
+              Construction Netting Compliance
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-3">
+              Mobilized Ward 48 joint inspection team to enforce mandatory 80% high-density shade-net barricades on the metro corridor construction stretch, reducing fugitive particulate drift.
+            </p>
+</div>
+<div class="p-3 bg-surface-container-low rounded-xl flex items-center justify-between text-body-sm">
+<span class="text-on-surface-variant">Inspectors: <strong class="text-primary font-semibold">Ward Engineer + Citizen Observers</strong></span>
+<span class="font-label-md text-label-md text-secondary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">verified</span> 100% Net Enclosure
+            </span>
+</div>
+</div>
+</div>
+<!-- Honor 4 -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm flex flex-col md:flex-row gap-6 items-start">
+<div class="w-16 h-16 rounded-2xl bg-primary flex items-center justify-center text-on-primary shrink-0">
+<span class="material-symbols-outlined text-[36px]">candlestick_chart</span>
+</div>
+<div class="flex-1 flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-primary-container text-on-primary font-semibold uppercase">Open Science Award</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">No Greenwashing Standard</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-1">
+              Telemetry Integrity Award
+            </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-3">
+              Unflinchingly published inconclusive sensor data during high-wind winter events without smoothing anomalies or claiming unwarranted carbon deductions. Complete public dataset on GitHub.
+            </p>
+</div>
+<div class="p-3 bg-surface-container-low rounded-xl flex items-center justify-between text-body-sm">
+<span class="text-on-surface-variant">Dataset: <strong class="text-primary font-semibold">Ward48-CleanAir-Telemetry-v1</strong></span>
+<span class="font-label-md text-label-md text-secondary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">verified</span> Open CC-BY-4.0
+            </span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Shareable Community Progress Card (WhatsApp / RWA Portal Showcase) -->
+<section class="w-full max-w-[1280px] mx-auto px-gutter py-4">
+<div class="bg-gradient-to-r from-surface-container-low via-surface-container to-surface-container-low rounded-3xl p-6 lg:p-10 shadow-sm border border-outline-variant/30">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<!-- Explainer & Sharing Triggers (Left 5 Cols) -->
+<div class="lg:col-span-5 flex flex-col gap-4">
+<div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-lowest text-secondary font-label-sm text-label-sm font-semibold w-max shadow-sm">
+<span class="material-symbols-outlined text-[16px]">share_reviews</span>
+            RWA WhatsApp &amp; Noticeboard Asset
+          </div>
+<h2 class="font-headline-lg text-headline-lg text-primary">
+            Broadcast Verified Truth, Not Vague Claims.
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            RWAs and Society Committees frequently struggle to communicate environmental progress without sounding like bureaucratic propaganda. Use this standardized proof card in your community WhatsApp groups, verified against open Bhopal telemetry.
+          </p>
+<div class="flex flex-col gap-2.5 pt-2">
+<div class="flex items-center gap-2.5 text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[20px]">task</span>
+              Includes verifiable hash verifiable against MPPCB sensors
+            </div>
+<div class="flex items-center gap-2.5 text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[20px]">aspect_ratio</span>
+              Formatted specifically for WhatsApp 1:1 card previews
+            </div>
+<div class="flex items-center gap-2.5 text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-secondary text-[20px]">translate</span>
+              Dual Hindi &amp; English bilingual summary included
+            </div>
+</div>
+<div class="flex flex-wrap items-center gap-3 pt-4">
+<button class="px-5 py-2.5 rounded-full bg-secondary text-on-secondary font-label-md text-label-md font-semibold hover:bg-secondary/90 transition-all flex items-center gap-2 shadow-sm" onclick="copyShareLink()" type="button">
+<span class="material-symbols-outlined text-[18px]">content_copy</span>
+              Copy WhatsApp Card Text
+            </button>
+<button class="px-5 py-2.5 rounded-full bg-surface-container-lowest text-primary font-label-md text-label-md font-semibold hover:bg-surface-bright transition-all flex items-center gap-2 shadow-sm border border-outline-variant/30" type="button">
+<span class="material-symbols-outlined text-[18px]">download</span>
+              Download High-Res PNG
+            </button>
+</div>
+</div>
+<!-- The Realistic Shareable Card Mockup (Right 7 Cols) -->
+<div class="lg:col-span-7 flex justify-center">
+<div class="w-full max-w-[540px] bg-surface-container-lowest rounded-2xl shadow-xl overflow-hidden border border-outline-variant/40 flex flex-col">
+<!-- Card Top Bar: BreatheWise Brand + Ward Info -->
+<div class="bg-primary text-on-primary px-6 py-4 flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary-container"></span>
+<span class="font-headline-sm text-headline-sm tracking-tight text-on-primary">BreatheWise Ward Proof</span>
+</div>
+<span class="font-label-sm text-label-sm px-2.5 py-0.5 rounded-full bg-primary-container text-on-primary-container uppercase font-semibold">
+                BHOPAL WARD 48
+              </span>
+</div>
+<!-- Card Body Content -->
+<div class="p-6 flex flex-col gap-5">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider font-semibold">Community Proof Snapshot</span>
+<h3 class="font-headline-md text-headline-md text-primary mt-0.5">
+                    Our Society's Clean-Air Proof
+                  </h3>
+<p class="font-label-md text-label-md text-on-surface-variant font-medium">
+                    Cycle: December 2024 • Arera Colony / Gulmohar
+                  </p>
+</div>
+<div class="w-12 h-12 rounded-xl bg-secondary-container/40 flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[26px]">energy_savings_leaf</span>
+</div>
+</div>
+<!-- Main Verified Highlight Banner -->
+<div class="bg-surface-container-low p-4 rounded-xl flex items-center justify-around text-center">
+<div>
+<div class="font-headline-lg text-headline-lg text-primary font-bold">38</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase">Verified Actions</div>
+</div>
+<div class="w-px h-10 bg-outline-variant/30"></div>
+<div>
+<div class="font-headline-lg text-headline-lg text-primary font-bold">142</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase">Families United</div>
+</div>
+<div class="w-px h-10 bg-outline-variant/30"></div>
+<div>
+<div class="font-headline-lg text-headline-lg text-secondary font-bold">100%</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant uppercase">Geotagged</div>
+</div>
+</div>
+<!-- Inline SVG Suppressed Dust Visualizer -->
+<div class="bg-surface-container-low p-4 rounded-xl flex flex-col gap-2">
+<div class="flex items-center justify-between text-label-sm font-label-sm">
+<span class="text-on-surface-variant font-semibold">10 No. Market Corridor Resuspension Curve</span>
+<span class="text-secondary font-bold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span> -24% Local PM10 Post-Misting
+                  </span>
+</div>
+<!-- Lightweight Sparkline Graphic under 2KB -->
+<svg class="w-full h-14 overflow-visible" fill="none" viewbox="0 0 460 70" xmlns="http://www.w3.org/2000/svg">
+<!-- Baseline Uncontrolled Curve (Dotted Muted) -->
+<path d="M10 45 C 70 30, 130 55, 200 20 C 270 -5, 340 40, 440 18" stroke="#c1c8c2" stroke-dasharray="4 4" stroke-width="2"></path>
+<!-- Controlled Corridor Curve (Solid Vibrant Sage) -->
+<path d="M10 48 C 70 38, 130 45, 200 48 C 270 52, 340 50, 440 56" stroke="#006c48" stroke-linecap="round" stroke-width="3"></path>
+<!-- Fill Area Below Controlled Curve -->
+<path d="M10 48 C 70 38, 130 45, 200 48 C 270 52, 340 50, 440 56 L 440 70 L 10 70 Z" fill="#92f7c3" fill-opacity="0.25"></path>
+<!-- Marker Point -->
+<circle cx="200" cy="48" fill="#006c48" r="4"></circle>
+</svg>
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant pt-1">
+<span>07:00 AM (Inversion)</span>
+<span>11:30 AM (STP Misting Done)</span>
+<span>03:00 PM (Boundary Dispersal)</span>
+</div>
+</div>
+<!-- Cryptographic Verification & Micro-QR Footer -->
+<div class="pt-2 flex items-center justify-between text-body-sm text-on-surface-variant border-t border-surface-container">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm font-bold uppercase tracking-wider text-primary">Certificate Hash</span>
+<span class="font-label-md text-label-md font-mono text-secondary font-semibold">BW-MP-W48-2024-CERT</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">
+                    Correlated with MPPCB TT Nagar Station Telemetry
+                  </span>
+</div>
+<!-- Minimalist QR Representation -->
+<div class="w-12 h-12 bg-surface-container-high p-1 rounded-lg flex items-center justify-center shrink-0">
+<svg class="w-10 h-10 text-primary" fill="currentColor" viewbox="0 0 24 24">
+<path d="M2 2h8v8H2V2zm2 2v4h4V4H4zm10-2h8v8h-8V2zm2 2v4h4V4h-4zM2 14h8v8H2v-8zm2 2v4h4v-4H4zm10-2h2v2h-2v-2zm4 0h2v2h-2v-2zm-4 4h2v2h-2v-2zm4 0h2v2h-2v-2zm-2-2h2v2h-2v-2zm4 4h2v2h-2v-2zm-4 0h2v2h-2v-2z"></path>
+</svg>
+</div>
+</div>
+</div>
+<!-- Card Action Footer -->
+<div class="bg-surface-container-low/70 px-6 py-3 border-t border-outline-variant/20 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px] text-secondary">lock</span>
+                Immutable Public Ledger Record
+              </span>
+<span class="font-label-sm text-label-sm text-primary font-bold">
+                Bhopal Clean Air Action Cell
+              </span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Monthly Appreciation & Civic Hall of Fame -->
+<section class="w-full max-w-[1280px] mx-auto px-gutter py-8">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="font-label-sm text-label-sm font-semibold uppercase tracking-wider text-secondary">Local Champions • नागरिक नायक</span>
+<span class="text-outline-variant">•</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">December 2024 Spotlight</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-primary">
+          Ward 48 Civic Hall of Fame
+        </h2>
+</div>
+<a class="font-label-md text-label-md text-secondary font-bold hover:underline flex items-center gap-1 self-start md:self-auto" href="#">
+        View Full Ward Roll (48 Contributors) <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</a>
+</div>
+<!-- Contributors Grid (3 Realistically Characterized Citizens) -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Contributor 1 -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-4 mb-4">
+<img class="w-14 h-14 rounded-full object-cover shadow-sm ring-2 ring-secondary-container" data-alt="Close up photographic portrait of an Indian gentleman in his late 50s with gentle smiling eyes, wearing a clean olive kurta, standing outdoors in Arera Colony Bhopal during morning light, warm authentic community portrait style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_dBBwwJTTs4N9y1oXHBW8seVvgeMH4Ec22Tbsc_Cas7Ia6T4AhSTcYKzoCUdiqd7J4Kx3mxCGZbccWWqp9oPmZKER4VT211w0f0Sqj-IjpTJgPyg7gK1sNuGw_36uFsbd7DiCvhbvhtv5UM7dEpEV0unaGJOoeujD5xC2J9wu3eiNWZmJQyk17iL466c0nKYx1nZOtZKTtrp0QyvOiGuaZryLMIIKfPbKHAfIuIQ"/>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary leading-tight">Rameshwar Verma</h3>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">RWA Sec 10 No. Market</span>
+</div>
+</div>
+<div class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-secondary-container/40 text-on-secondary-container font-label-sm text-label-sm font-semibold mb-3">
+<span class="material-symbols-outlined text-[14px]">local_shipping</span> 35 Misting Runs Organized
+          </div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Personally tracked BMC water tanker routes and verified non-potable STP source paperwork to ensure no drinking water was diverted for dust dampening.
+          </p>
+</div>
+<div class="pt-4 mt-4 border-t border-surface-container flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>Peer Votes: <strong>94 Endorsements</strong></span>
+<span class="text-secondary font-bold">100% Geotagged</span>
+</div>
+</div>
+<!-- Contributor 2 -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-4 mb-4">
+<img class="w-14 h-14 rounded-full object-cover shadow-sm ring-2 ring-secondary-container" data-alt="Portrait of an Indian woman botanist in her early 40s wearing spectacles and an indigo handloom cotton dupatta, holding an ambient air sensor probe outdoors near green foliage in Bhopal, clear focused natural expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBq3GhjUCRoRdnHrFn70rXmRZPjyarV27gxKmqm16S9baYl5cSVR4yHKBMKLduuY6ooL2Q_Go2lSsu9L4kJPLOYAkRdNVcYnmKtoiskeRxl13jjSBhnygw3YTYscOU2xdsURrIfPQcWmGFp3Y-Xtl024B8eiyNtalWvkJWyTZAfbQn9yJE_M5mDHiM1Z_9E5fkMEfkf9VcvHaGQhSFS4HyJnlJgNgqyAmDkaQAyERw"/>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary leading-tight">Dr. Sunita Patel</h3>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Botanist Volunteer</span>
+</div>
+</div>
+<div class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-semibold mb-3">
+<span class="material-symbols-outlined text-[14px]">compost</span> 150m Roadside Mulching
+          </div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Designed native leaf-litter bio-mulch barriers alongside Gulmohar road verges, physically trapping fugitive dust particles before tire-resuspension occurred.
+          </p>
+</div>
+<div class="pt-4 mt-4 border-t border-surface-container flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>Peer Votes: <strong>82 Endorsements</strong></span>
+<span class="text-secondary font-bold">Scientific Validation</span>
+</div>
+</div>
+<!-- Contributor 3 -->
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-4 mb-4">
+<img class="w-14 h-14 rounded-full object-cover shadow-sm ring-2 ring-secondary-container" data-alt="Photographic portrait of a young Indian male college student in his early 20s with an engaged friendly demeanor, wearing a simple forest-green zip jacket, holding a mobile phone running an air quality map outdoors in Bhopal." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQc9NQlDsa4LUrQxjfwJcoz9SMbIdKDgl4yVDEizmJw9stSnUSPQMLwpbYv6j5ds6RoqN9YJMISywWfzYhSF-5x94YGMphN1N8-P2rQkfXgCdRX70NyBk1_MBxAyX6pqXti5-ma--qE3Al0JFNF7IzQKKgTVolen6Yol4lKciDrWmWTqO7U-XA6MJnUQUyCsYgUhNjESzsfNJL3lCu6Tf2WxTDCuRQiLWhdoW99F4"/>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary leading-tight">Aarav Sharma</h3>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Youth Air Ambassador</span>
+</div>
+</div>
+<div class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-tertiary-fixed text-tertiary font-label-sm text-label-sm font-semibold mb-3">
+<span class="material-symbols-outlined text-[14px]">smartphone</span> 42 Voice Reports Verified
+          </div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Trained 18 elderly residents in Arera Colony E-Sector to log Hindi voice memos identifying open construction rubble dumps during evening walks.
+          </p>
+</div>
+<div class="pt-4 mt-4 border-t border-surface-container flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>Peer Votes: <strong>112 Endorsements</strong></span>
+<span class="text-secondary font-bold">Ward 48 Leader</span>
+</div>
+</div>
+</div>
+<!-- Empirical Pride vs Pseudoscience Explainer Callout -->
+<div class="mt-8 bg-surface-container-low rounded-2xl p-6 lg:p-8 flex flex-col md:flex-row items-center gap-6">
+<div class="w-16 h-16 rounded-2xl bg-primary text-on-primary flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[36px]">science</span>
+</div>
+<div class="flex-1">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1">
+          Why Evidence-Based Recognition Matters
+        </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Climate despair grows when citizens are handed token "eco-points" or told that planting three saplings cancelled out regional smog. BreatheWise replaces greenwashing with rigorous civic audit trails. When your RWA stabilizes a dusty shoulder or shifts family ventilation away from inversion hours, that real physical protection is recorded and verified against MPPCB stations.
+        </p>
+</div>
+<div class="shrink-0">
+<button class="px-5 py-2.5 rounded-full bg-surface-container-lowest text-primary font-label-md text-label-md font-semibold hover:bg-surface-bright transition-all shadow-sm" type="button">
+          Read Audit Standard v1.2
+        </button>
+</div>
+</div>
+</section>
+<!-- 6. Bottom Sticky / Floating Action Drawer for Active Society Lead -->
+<section class="w-full max-w-[1280px] mx-auto px-gutter pb-8 pt-2">
+<div class="bg-surface-container-lowest rounded-2xl p-4 lg:px-6 shadow-md border border-outline-variant/30 flex flex-col sm:flex-row items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<span class="w-3 h-3 rounded-full bg-secondary animate-ping"></span>
+<div>
+<span class="font-label-md text-label-md text-primary font-bold">Upcoming Verification Audit:</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">BMC Joint Site Inspection on Metro Corridor #44 scheduled for Thursday, 10:30 AM.</span>
+</div>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<button class="px-4 py-2 rounded-full bg-surface-container-low text-primary font-label-md text-label-md font-semibold hover:bg-surface-container transition-all" type="button">
+          RSVP as Observer
+        </button>
+<button class="px-4 py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md font-semibold hover:bg-primary-container transition-all shadow-sm" type="button">
+          Submit Evidence
+        </button>
+</div>
+</div>
+</section>
+</div></main><footer class="w-full bg-surface-container-low mt-space-xl py-space-xl"><div class="w-full max-w-[1280px] mx-auto px-gutter flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex flex-col gap-1 text-center md:text-left"><div class="flex items-center justify-center md:justify-start gap-space-xs"><span class="font-label-md text-label-md text-primary font-bold">BreatheWise MP</span><span class="w-1.5 h-1.5 rounded-full bg-secondary inline-block"></span><span class="font-label-sm text-label-sm text-on-surface-variant">Bhopal Clean Air Pilot v1.0</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">Empowering families, societies, and ward committees with real-time breathable data intelligence.</p></div><div class="flex flex-wrap items-center justify-center gap-space-md font-label-md text-label-md text-on-surface-variant"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-secondary">verified_user</span> CPCB / MPPCB Open Data Standard</span><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-secondary">lock</span> Privacy &amp; Consent First</span><span class="text-outline-variant">•</span><span>© 2024 BreatheWise Foundation</span></div></div></footer></body></html>

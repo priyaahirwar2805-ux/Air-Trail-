@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>BreatheWise - AI Family &amp; Community Clean-Air Assistant</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"tertiary":"#322400","on-primary-fixed-variant":"#274e3d","surface-dim":"#d0daf0","surface-variant":"#d9e3f9","on-error":"#ffffff","inverse-surface":"#273141","error":"#ba1a1a","outline-variant":"#c1c8c2","on-secondary":"#ffffff","on-primary-container":"#86af99","surface-container-highest":"#d9e3f9","on-secondary-fixed-variant":"#005235","on-primary-fixed":"#002114","surface-container-lowest":"#ffffff","secondary-container":"#92f7c3","on-tertiary":"#ffffff","primary-fixed-dim":"#a5d0b9","outline":"#717973","primary-container":"#1b4332","inverse-on-surface":"#ebf1ff","on-error-container":"#93000a","secondary-fixed":"#92f7c3","on-primary":"#ffffff","tertiary-fixed":"#ffdf96","surface-container":"#e7eeff","inverse-primary":"#a5d0b9","surface-container-high":"#dee8ff","tertiary-fixed-dim":"#e7c268","surface-container-low":"#f0f3ff","on-secondary-container":"#00734d","on-surface":"#121c2c","on-tertiary-fixed":"#251a00","surface-tint":"#3f6653","background":"#f9f9ff","on-background":"#121c2c","error-container":"#ffdad6","on-secondary-fixed":"#002113","surface-bright":"#f9f9ff","on-tertiary-container":"#c4a24c","surface":"#f9f9ff","primary":"#012d1d","on-tertiary-fixed-variant":"#5a4400","secondary":"#006c48","secondary-fixed-dim":"#75daa8","primary-fixed":"#c1ecd4","on-surface-variant":"#414844","tertiary-container":"#4c3900"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-xs":"0.25rem","gutter":"1.5rem","space-sm":"0.5rem","space-lg":"1.5rem","margin":"2rem","margin-sm":"1rem","gutter-sm":"1rem","space-md":"1rem","space-xl":"2.5rem"},"fontFamily":{"display-lg-mobile":["Plus Jakarta Sans"],"label-sm":["Space Grotesk"],"headline-lg":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"display-lg":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"headline-sm":["Plus Jakarta Sans"],"headline-xl":["Plus Jakarta Sans"],"body-md":["Plus Jakarta Sans"],"label-lg":["Space Grotesk"],"label-md":["Space Grotesk"],"headline-md":["Plus Jakarta Sans"],"headline-xl-mobile":["Plus Jakarta Sans"]},"fontSize":{"display-lg-mobile":["38px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"label-sm":["10px",{"lineHeight":"14px","letterSpacing":"0.05em","fontWeight":"500"}],"headline-lg":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","letterSpacing":"-0.01em","fontWeight":"400"}],"display-lg":["56px",{"lineHeight":"64px","letterSpacing":"-0.03em","fontWeight":"700"}],"body-sm":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"headline-sm":["18px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"600"}],"headline-xl":["40px",{"lineHeight":"48px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-md":["16px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"18px","letterSpacing":"0.04em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.03em","fontWeight":"500"}],"headline-md":["22px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"600"}],"headline-xl-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"700"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(27,67,50,0.05)]"><div class="h-20 w-full max-w-[1280px] mx-auto px-gutter flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md"><img alt="BreatheWise Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrDCdbZqCO7G-jaLmM2E2V3Vs1Z7p7HeBIlAsczshnZ1iUE1fIedfyvBOhqNsWNKHjEBzx0szkbJ3Q_V9LymN0nlc0mQYWD54BHs0gZrNTE59jxsslgYJEtS4NaaI8ilHh3-AZlP9sxu-pM5pAnsaknbyzFo3bV7bAqWWXgISBkr7AjrxCv-8ODtrHCrhgje0x4Kr6LFg4jGBjztdaPRUXJmWkYC9VAFONf92ue-ljMI"/><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-primary tracking-tight">BreatheWise</span><span class="font-label-sm text-label-sm text-on-secondary-container bg-secondary-container/50 px-space-xs py-0.5 rounded-full uppercase">Bhopal Pilot</span></div><span class="hidden lg:inline-block font-label-sm text-label-sm text-on-surface-variant">Breathe Better. Live Smarter.</span></div></div><div class="hidden xl:flex items-center gap-space-sm bg-surface-container-lowest px-space-md py-space-xs rounded-full shadow-[0_2px_6px_rgba(27,67,50,0.04)]"><span class="material-symbols-outlined text-secondary text-[18px]">location_on</span><div class="flex flex-col"><span class="font-label-md text-label-md text-primary font-semibold">Arera Colony / TT Nagar, Bhopal</span><span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-secondary inline-block animate-pulse"></span>MPPCB Station • 1.4 km away • 18 min ago</span></div></div><nav class="hidden md:flex items-center gap-space-xs bg-surface-container-low p-1.5 rounded-full" data-active-classes="bg-primary-container text-on-primary font-semibold shadow-[0_2px_8px_rgba(27,67,50,0.12)]"><a aria-current="page" class="px-space-md py-2 rounded-full transition-all bg-primary-container text-on-primary font-semibold shadow-[0_2px_8px_rgba(27,67,50,0.12)]" data-path="airview-dashboard" href="#">AirView Dashboard</a><a class="px-space-md py-2 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="breatheplan-ai" href="#">BreathePlan AI</a><a class="px-space-md py-2 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="report-issue" href="#">Report Issue</a><a class="px-space-md py-2 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="community-action-board" href="#">Community Action</a><a class="px-space-md py-2 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="impactproof" href="#">ImpactProof</a><a class="px-space-md py-2 rounded-full font-label-md text-label-md text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all" data-path="green-recognition" href="#">Recognition</a></nav><div class="flex items-center gap-space-sm"><button aria-label="AQI Caution Trigger" class="flex items-center gap-1 bg-surface-container-low px-2 py-1 rounded-full text-on-surface-variant hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[18px] text-tertiary-container">notifications_active</span><span class="hidden 2xl:inline font-label-sm text-label-sm text-on-tertiary-container font-semibold">Advisory Active</span></button><div class="flex items-center bg-surface-container-low rounded-full p-0.5 text-on-surface-variant font-label-sm text-label-sm"><button class="px-2 py-1 rounded-full bg-surface-container-lowest text-primary font-bold shadow-[0_1px_3px_rgba(0,0,0,0.06)]" type="button">EN</button><button class="px-2 py-1 rounded-full text-on-surface-variant hover:text-on-surface" type="button">हिन्दी</button></div><button aria-label="Notifications" class="w-8 h-8 rounded-full flex items-center justify-center bg-surface-container-low text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-colors" type="button"><span class="material-symbols-outlined text-[20px]">notifications</span></button><div class="flex items-center gap-space-sm pl-space-xs"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-secondary-container" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBBmBXjiirud98EsYtbh1AdZ9dKT6ZADPjzzjWcE9-d2XH4WeZJBao8V5GvZ6hncXkkdGrYWTOVEH9MActWLWbbwlDXranEO03a9H0E0ydnFfgEwMOJvWotwbl7YToYODhQ7I6lB7O3daNgSzkW3qVoeCaQrT6uXFOcohGBgDB8NfMCnBHdtIeheU1_YWXVjLhKjSAjmE2dUqQuzTdsEXt8itv_B_ec_vUsETF-9fs"/><div class="hidden lg:flex flex-col"><span class="font-label-md text-label-md text-primary font-semibold leading-tight">Priya Sharma</span><span class="font-label-sm text-label-sm text-on-surface-variant leading-tight">Society Lead</span></div></div></div></div></header><main class="w-full pt-20 bg-surface"><div class="flex flex-col w-full">
+<!-- Dynamic Atmospheric Underlay Scrim -->
+<div class="relative w-full max-w-[1280px] mx-auto px-gutter pb-space-xl">
+<!-- Top Spatial Anchor & Ambient Glow -->
+<div class="absolute -top-12 left-1/4 w-96 h-96 bg-secondary-container/20 rounded-full blur-3xl pointer-events-none -z-10"></div>
+<div class="absolute top-48 right-10 w-80 h-80 bg-tertiary-fixed/15 rounded-full blur-3xl pointer-events-none -z-10"></div>
+<!-- 1. Station & Data Integrity Banner -->
+<section class="w-full pt-space-lg mb-space-lg">
+<div class="bg-surface-container-lowest shadow-sm rounded-xl p-space-md md:p-space-lg flex flex-col lg:flex-row lg:items-center justify-between gap-space-md relative overflow-hidden">
+<!-- Environmental status indicator strip -->
+<div class="absolute top-0 left-0 bottom-0 w-1.5 bg-gradient-to-b from-secondary to-primary-container"></div>
+<div class="flex flex-col gap-1.5 pl-space-xs">
+<div class="flex flex-wrap items-center gap-space-xs md:gap-space-sm">
+<span class="inline-flex items-center gap-1.5 bg-secondary-container/40 text-on-secondary-container px-2.5 py-1 rounded-full font-label-md text-label-md font-semibold tracking-wide">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+              Live Continuous Feed • Calibrated Beta Sensor
+            </span>
+<span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-on-surface-variant bg-surface-container-low px-2 py-1 rounded-full">
+<span class="material-symbols-outlined text-[15px] text-secondary">verified</span>
+              MPPCB / CPCB Open Mesh
+            </span>
+<span class="text-on-surface-variant font-label-sm text-label-sm hidden sm:inline">•</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]">update</span>
+              14 min ago (11:32 AM IST)
+            </span>
+</div>
+<div class="flex items-center gap-2 mt-1">
+<span class="material-symbols-outlined text-secondary text-[22px]">sensors</span>
+<h2 class="font-headline-sm text-headline-sm text-primary tracking-tight">
+              Paryavaran Parisar, E-5 Arera Colony, Bhopal
+            </h2>
+</div>
+<div class="flex flex-wrap items-center gap-x-3 gap-y-1 font-body-sm text-body-sm text-on-surface-variant">
+<span class="flex items-center gap-1 font-medium text-primary">
+<span class="material-symbols-outlined text-[16px] text-secondary">near_me</span>
+              1.2 km from your home
+            </span>
+<span class="text-outline-variant">•</span>
+<span>Continuous Ambient Air Monitoring Station (CAAQMS-04)</span>
+<span class="text-outline-variant">•</span>
+<span class="text-on-surface-variant font-label-sm text-label-sm">Auto-alerts stale telemetry if &gt;60m</span>
+</div>
+</div>
+<!-- Telemetry Controls & PDF Exporter -->
+<div class="flex items-center flex-wrap gap-space-xs self-start lg:self-center shrink-0">
+<button class="group flex items-center gap-1.5 bg-surface-container-low hover:bg-surface-container-high px-3 py-2 rounded-lg font-label-md text-label-md text-on-surface transition-all" id="toggle-latency-btn" onclick="toggleTelemetrySim()" type="button">
+<span class="material-symbols-outlined text-[18px] text-on-surface-variant group-hover:rotate-180 transition-transform">autorenew</span>
+<span id="latency-label">Simulate Latency</span>
+</button>
+<button class="flex items-center gap-1.5 bg-primary-container text-on-primary hover:bg-primary px-3.5 py-2 rounded-lg font-label-md text-label-md shadow-sm transition-all" onclick="downloadAuditReport()" type="button">
+<span class="material-symbols-outlined text-[18px] text-secondary-fixed">download</span>
+<span>Daily Air Audit PDF</span>
+</button>
+</div>
+</div>
+<!-- Stale notification bar (hidden by default) -->
+<div class="hidden mt-2 bg-error-container text-on-error-container p-3 rounded-lg flex items-center justify-between gap-3 animate-fadeIn" id="stale-alert-banner">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-error">warning</span>
+<span class="font-body-sm text-body-sm font-semibold">Simulated Stale Feed: Last sync &gt; 68 minutes ago. System falling back to Arera Ward 46 Backup Mesh Sensor.</span>
+</div>
+<button class="text-error font-label-md text-label-md underline hover:opacity-80" onclick="toggleTelemetrySim()">Reset to Live Feed</button>
+</div>
+</section>
+<!-- 2. Primary Air Intelligence Hero: Asymmetric Sculpted Grid -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-space-md lg:gap-space-lg mb-space-lg items-stretch">
+<!-- Massive Sculpted AQI Card (7 Columns) -->
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-2xl p-space-lg md:p-space-xl shadow-sm flex flex-col justify-between relative overflow-hidden">
+<!-- Subtle natural topography ambient overlay -->
+<div class="absolute -right-16 -bottom-16 w-72 h-72 rounded-full bg-tertiary-fixed/20 blur-2xl pointer-events-none"></div>
+<!-- Overline category and Dual language badge -->
+<div class="flex items-center justify-between gap-space-sm mb-space-md">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary-container"></span>
+<span class="font-label-md text-label-md tracking-wider uppercase text-on-surface-variant font-semibold">Real-Time Atmosphere • Bhopal South</span>
+</div>
+<div class="flex items-center gap-1.5 bg-surface-container-low px-3 py-1 rounded-full text-on-tertiary-container font-label-sm text-label-sm font-medium">
+<span class="material-symbols-outlined text-[16px] text-tertiary-container">translate</span>
+<span>मध्यम / संवेदनशील वर्ग ध्यान दें</span>
+</div>
+</div>
+<!-- Metric Display & Circular Gauge Row -->
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-md my-space-xs">
+<!-- AQI Scale -->
+<div class="flex flex-col">
+<div class="flex items-baseline gap-2">
+<span class="font-display-lg text-display-lg text-primary tracking-tight font-extrabold" id="main-aqi-value">168</span>
+<span class="font-headline-sm text-headline-sm text-on-surface-variant font-medium">AQI</span>
+<span class="inline-flex items-center ml-2 text-tertiary-container bg-tertiary-fixed/40 px-2 py-0.5 rounded font-label-sm text-label-sm font-semibold">
+                NAQI Scale
+              </span>
+</div>
+<div class="mt-2 flex items-center gap-2">
+<span class="w-3.5 h-3.5 rounded-full bg-[#c4a24c] inline-block shadow-sm"></span>
+<span class="font-headline-md text-headline-md text-primary font-bold">Unhealthy for Sensitive Groups</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 max-w-md">
+              Winter inversion layer trapping fine vehicular and road-dust particulates in TT Nagar / Arera Basin.
+            </p>
+</div>
+<!-- Circular Gauge Representation (SVG) -->
+<div class="relative w-36 h-36 shrink-0 self-center">
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 120 120">
+<circle class="text-surface-container-high" cx="60" cy="60" fill="transparent" r="48" stroke="currentColor" stroke-width="10"></circle>
+<!-- Stroke dasharray: 2 * PI * 48 ~= 301.6. AQI 168/300 ~= 56% -> 168.9 offset: 301.6 - 168.9 = 132.7 -->
+<circle class="transition-all duration-1000" cx="60" cy="60" fill="transparent" r="48" stroke="#c4a24c" stroke-dasharray="301.6" stroke-dashoffset="132" stroke-linecap="round" stroke-width="10"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-[24px] text-tertiary-container">air</span>
+<span class="font-label-sm text-label-sm uppercase font-bold text-on-surface-variant mt-0.5">PM2.5 Dominant</span>
+</div>
+</div>
+</div>
+<!-- Multi-Metric Sensor Pod Microgrid -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-space-sm pt-space-md mt-space-md border-t-0 bg-surface-container-low/60 rounded-xl p-space-sm">
+<div class="p-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase font-medium">PM 2.5</span>
+<div class="flex items-baseline gap-1 mt-0.5">
+<span class="font-headline-sm text-headline-sm font-bold text-primary">84</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">µg/m³</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary font-medium">3.4x WHO Limit</span>
+</div>
+<div class="p-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase font-medium">PM 10</span>
+<div class="flex items-baseline gap-1 mt-0.5">
+<span class="font-headline-sm text-headline-sm font-bold text-primary">142</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">µg/m³</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-medium">Dust Coarse</span>
+</div>
+<div class="p-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase font-medium">Temp &amp; Humidity</span>
+<div class="flex items-baseline gap-1 mt-0.5">
+<span class="font-headline-sm text-headline-sm font-bold text-primary">26°C</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">/ 48%</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Dew Pt 14°C</span>
+</div>
+<div class="p-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant block uppercase font-medium">Local Wind</span>
+<div class="flex items-baseline gap-1 mt-0.5">
+<span class="font-headline-sm text-headline-sm font-bold text-primary">6</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">km/h NW</span>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary-container font-medium">Surface Inversion</span>
+</div>
+</div>
+<!-- Plain Language Health Translation Box -->
+<div class="mt-space-md p-space-md rounded-xl bg-surface-container-high/60 flex items-start gap-space-sm">
+<div class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center shrink-0 mt-0.5">
+<span class="material-symbols-outlined text-[18px]">medical_services</span>
+</div>
+<div class="flex flex-col gap-0.5">
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md text-primary font-bold">Health Guidance for Today</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold bg-secondary-container/60 px-2 py-0.2 rounded-full">School &amp; Senior Guard</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+              Children, elders, and residents with asthma should avoid vigorous outdoor sports between <span class="font-bold text-primary">6:00 AM – 9:30 AM</span> when boundary air is thickest.
+            </p>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1 italic">
+              "संवेदनशील व्यक्तियों के लिए सुबह के समय बाहर व्यायाम सीमित रखें और दोपहर को खुली धूप में वॉक करें।"
+            </p>
+</div>
+</div>
+</div>
+<!-- Right Visual & Context Pod (5 Columns) -->
+<div class="lg:col-span-5 flex flex-col gap-space-md justify-between">
+<!-- Bhopal Ward Satellite / Local Sensor Map Card -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm flex flex-col justify-between overflow-hidden relative group">
+<div class="flex items-center justify-between mb-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">map</span>
+<h3 class="font-headline-sm text-headline-sm text-primary">Micro-Zone Air Mosaic</h3>
+</div>
+<span class="font-label-sm text-label-sm bg-surface-container px-2 py-0.5 rounded text-on-surface-variant font-medium">South Bhopal Basin</span>
+</div>
+<!-- Interactive Location Simulated Map with Visual Data Pins -->
+<div class="w-full h-44 rounded-xl bg-cover bg-center relative overflow-hidden shadow-inner" data-alt="Satellite map view of Arera Colony and TT Nagar Bhopal showing lush green lake boundaries of Shahpura Lake and residential streets overlaid with gentle environmental monitoring pins and clean gradient lines" data-location="Arera Colony, Bhopal, Madhya Pradesh, India" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAcBQ-eAM1jyw9nj9EFOSIueD4La2WPFDuii_BhNltp4B31ZT-UnruLaqRTfZSEEhaDqE2uZPETj13r4onYQmjl8N0Lbb4CIU9h3PqENNR5SCOHJ0T-7-u8Ckqg64D6GtkiTmTkmcrMqcZ2VTSC6a8Si3rVffNWLNh3PG6iLrDef8M7z__QTDILYc-mFAQTS3xEJK0hLNjJF9tIrW5E998gtHmhut0XJW019l1opX0')">
+<div class="absolute inset-0 bg-primary/20 backdrop-brightness-95"></div>
+<!-- Map Data Overlay Badge -->
+<div class="absolute top-2.5 left-2.5 bg-surface-container-lowest/90 backdrop-blur-md px-2.5 py-1.5 rounded-lg shadow-sm">
+<div class="flex items-center gap-1.5">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm font-bold text-primary">E-5 Station: 168 AQI</span>
+</div>
+</div>
+<!-- Nearby Station Pin 2 -->
+<div class="absolute bottom-3 right-3 bg-surface-container-lowest/90 backdrop-blur-md px-2.5 py-1 rounded-lg shadow-sm">
+<div class="flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-secondary-fixed-dim"></span>
+<span class="font-label-sm text-label-sm text-on-surface">Shahpura Lake: 142 AQI</span>
+</div>
+</div>
+<div class="absolute top-3 right-3 bg-surface-container-lowest/90 backdrop-blur-md px-2 py-0.5 rounded text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] align-middle text-secondary">wind_power</span> 6 km/h NW
+            </div>
+</div>
+<div class="mt-space-sm flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm">
+<span class="text-on-surface-variant">Shahpura &amp; 10 No. Market micro-corridor</span>
+<a class="font-label-sm text-label-sm text-secondary font-bold hover:underline flex items-center gap-0.5" href="#">
+              Explore 8 Local Sensors <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Bhopal Community Weather & Lake Breeze Snapshot -->
+<div class="bg-surface-container-high/40 rounded-2xl p-space-md flex items-center gap-space-md shadow-sm">
+<div class="w-14 h-14 rounded-xl bg-secondary-container/50 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[30px]">water_ec</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider">Shahpura Lake Microclimate</span>
+<span class="font-headline-sm text-headline-sm text-primary font-bold">Lake Breeze Effect Active</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+              Lakefront moisture reduces ambient airborne PM10 by ~18% compared to main link transit roads.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. 24-Hour Predictive & Historical Diurnal Trend Chart -->
+<section class="w-full bg-surface-container-lowest rounded-2xl p-space-md md:p-space-xl shadow-sm mb-space-lg">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm mb-space-md">
+<div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[22px]">show_chart</span>
+<h3 class="font-headline-md text-headline-md text-primary font-bold">Diurnal Winter Smog Curve (Today &amp; Forecast)</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            Bhopal winter atmospheric dynamics: Morning thermal inversion, afternoon solar mixing clearance, and evening transit rebound.
+          </p>
+</div>
+<!-- Safe Window Pill Tag -->
+<div class="bg-secondary-container/50 text-on-secondary-container px-3.5 py-2 rounded-xl flex items-center gap-2 self-start md:self-center">
+<span class="material-symbols-outlined text-[20px] text-secondary">window</span>
+<div>
+<span class="font-label-sm text-label-sm uppercase font-bold tracking-wider block">Recommended Aeration</span>
+<span class="font-label-md text-label-md font-bold">1:30 PM – 4:00 PM (Best AQI ~128)</span>
+</div>
+</div>
+</div>
+<!-- Trend Visualization (Responsive SVG Area & Curve) -->
+<div class="w-full h-56 md:h-64 relative mt-space-md">
+<svg class="w-full h-full overflow-visible" preserveaspectratio="none" viewbox="0 0 800 200">
+<defs>
+<lineargradient id="curveGradient" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#c4a24c" stop-opacity="0.25"></stop>
+<stop offset="70%" stop-color="#92f7c3" stop-opacity="0.1"></stop>
+<stop offset="100%" stop-color="#92f7c3" stop-opacity="0"></stop>
+</lineargradient>
+<lineargradient id="safeWindowHatch" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#006c48" stop-opacity="0.12"></stop>
+<stop offset="100%" stop-color="#006c48" stop-opacity="0.02"></stop>
+</lineargradient>
+</defs>
+<!-- Safe Aeration Window Area (1:30 PM to 4:00 PM -> X=375 to X=500) -->
+<rect fill="url(#safeWindowHatch)" height="170" rx="8" width="125" x="375" y="10"></rect>
+<line stroke="#006c48" stroke-dasharray="3,3" stroke-width="1.5" x1="375" x2="375" y1="10" y2="180"></line>
+<line stroke="#006c48" stroke-dasharray="3,3" stroke-width="1.5" x1="500" x2="500" y1="10" y2="180"></line>
+<text fill="#006c48" font-family="Space Grotesk" font-size="10" font-weight="700" text-anchor="middle" x="437" y="28">SAFE NATURAL AIRING</text>
+<!-- Background Reference Grid Lines -->
+<line stroke="#d9e3f9" stroke-dasharray="4,4" stroke-width="1" x1="0" x2="800" y1="40" y2="40"></line>
+<text fill="#717973" font-family="Space Grotesk" font-size="9" x="5" y="38">200 Very Unhealthy</text>
+<line stroke="#d9e3f9" stroke-dasharray="4,4" stroke-width="1" x1="0" x2="800" y1="90" y2="90"></line>
+<text fill="#717973" font-family="Space Grotesk" font-size="9" x="5" y="88">150 Moderate / Sensitive</text>
+<line stroke="#d9e3f9" stroke-dasharray="4,4" stroke-width="1" x1="0" x2="800" y1="150" y2="150"></line>
+<text fill="#717973" font-family="Space Grotesk" font-size="9" x="5" y="148">100 Satisfactory</text>
+<!-- Area Fill Under Curve -->
+<path d="M 0,45 
+                   C 70,30 110,35 150,55 
+                   C 220,95 280,125 350,135 
+                   C 410,145 470,140 540,110 
+                   C 620,80 700,60 800,75 
+                   L 800,180 L 0,180 Z" fill="url(#curveGradient)"></path>
+<!-- Main Air Quality Trend Spline -->
+<path d="M 0,45 
+                   C 70,30 110,35 150,55 
+                   C 220,95 280,125 350,135 
+                   C 410,145 470,140 540,110 
+                   C 620,80 700,60 800,75" fill="none" stroke="#1b4332" stroke-linecap="round" stroke-width="3"></path>
+<!-- Peak 1: Morning Inversion Peak (7:30 AM) -->
+<circle cx="80" cy="34" fill="#ba1a1a" r="5"></circle>
+<text fill="#ba1a1a" font-family="Space Grotesk" font-size="11" font-weight="700" text-anchor="middle" x="80" y="24">194 Peak (7:30 AM)</text>
+<!-- Current Point (11:30 AM) -->
+<circle cx="280" cy="120" fill="#012d1d" r="7"></circle>
+<circle cx="280" cy="120" fill="#ffffff" r="3"></circle>
+<text fill="#012d1d" font-family="Space Grotesk" font-size="11" font-weight="700" text-anchor="middle" x="280" y="110">Now: 168 AQI</text>
+<!-- Valley Point: 2:30 PM Clean Window -->
+<circle cx="437" cy="142" fill="#006c48" r="5"></circle>
+<text fill="#006c48" font-family="Space Grotesk" font-size="11" font-weight="700" text-anchor="middle" x="437" y="160">128 (2:30 PM)</text>
+<!-- Evening Rush Peak (7:00 PM) -->
+<circle cx="670" cy="65" fill="#4c3900" r="5"></circle>
+<text fill="#4c3900" font-family="Space Grotesk" font-size="11" font-weight="700" text-anchor="middle" x="670" y="55">178 (7:00 PM)</text>
+</svg>
+<!-- Time Axis Labels -->
+<div class="flex justify-between items-center text-on-surface-variant font-label-sm text-label-sm pt-2">
+<span>6:00 AM</span>
+<span>8:00 AM</span>
+<span>10:00 AM</span>
+<span class="font-bold text-primary">12:00 PM</span>
+<span class="text-secondary font-bold">2:00 PM (Airing)</span>
+<span>4:00 PM</span>
+<span>6:00 PM (Rush)</span>
+<span>8:00 PM</span>
+<span>10:00 PM</span>
+</div>
+</div>
+<!-- Quick Analysis Takeaway Strip -->
+<div class="mt-space-md grid grid-cols-1 md:grid-cols-3 gap-space-sm pt-space-sm">
+<div class="bg-surface-container-low p-space-sm rounded-xl">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase font-semibold">Morning Trigger</span>
+<p class="font-body-sm text-body-sm text-on-surface mt-1">Ground chill keeps chimney smoke and school bus diesel exhaust trapped below 30 meters.</p>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded-xl">
+<span class="font-label-sm text-label-sm text-secondary uppercase font-semibold">Midday Sun Scrubbing</span>
+<p class="font-body-sm text-body-sm text-on-surface mt-1">Thermal currents elevate pollutants; optimal period for opening west-facing society windows.</p>
+</div>
+<div class="bg-surface-container-low p-space-sm rounded-xl">
+<span class="font-label-sm text-label-sm text-tertiary uppercase font-semibold">Evening Commute Warning</span>
+<p class="font-body-sm text-body-sm text-on-surface mt-1">Hoshangabad Road and Link Road No. 1 peak dust settles between 6:30 PM - 8:30 PM.</p>
+</div>
+</div>
+</section>
+<!-- 4. Today's Recommended Family Actions (Smart Action Bento Grid) -->
+<section class="mb-space-lg">
+<div class="flex items-center justify-between mb-space-md">
+<div>
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Intelligent Domestic Stewardship</span>
+<h3 class="font-headline-md text-headline-md text-primary font-bold">Prescriptive Actions for Your Household</h3>
+</div>
+<span class="hidden sm:inline font-label-md text-label-md text-on-surface-variant">Personalized for Arera Colony Family Profile</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-md">
+<!-- Tile 1: Indoor Air Action -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-md md:p-space-lg shadow-sm flex flex-col justify-between hover:shadow-md transition-all group">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="w-10 h-10 rounded-xl bg-secondary-container/40 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">mode_fan</span>
+</span>
+<span class="font-label-sm text-label-sm bg-surface-container px-2 py-0.5 rounded-full text-on-surface font-semibold">Indoor Protocol</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary font-bold">Bedroom HEPA &amp; Moist Mopping</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+              Set HEPA air purifier to <span class="font-semibold text-primary">Silent Mode</span> in children’s study room. Strictly avoid dry broom sweeping; request domestic staff to use wet microfiber mopping to suppress fine PM10 dust resurgence.
+            </p>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+              Target: Maintain &lt;25 µg/m³
+            </span>
+<button aria-label="Mark done" class="w-8 h-8 rounded-full bg-surface-container-low hover:bg-surface-container-high flex items-center justify-center text-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">done</span>
+</button>
+</div>
+</div>
+<!-- Tile 2: Outdoor Advisory -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-md md:p-space-lg shadow-sm flex flex-col justify-between hover:shadow-md transition-all group">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="w-10 h-10 rounded-xl bg-tertiary-fixed/30 text-tertiary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">directions_run</span>
+</span>
+<span class="font-label-sm text-label-sm bg-tertiary-fixed/40 px-2 py-0.5 rounded-full text-on-tertiary-fixed font-semibold">Outdoor Shift</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary font-bold">Reschedule Shahpura Lake Jogging</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+              Shift high-intensity cardio from dusk (6:30 PM) to <span class="font-semibold text-primary">3:15 PM brisk walking</span>. The lower boundary layer during cold evenings spikes inhaled particulate load by up to 2.8x during heavy respiration.
+            </p>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-tertiary-container font-medium flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">schedule</span>
+              Best slot: 3:00 – 4:30 PM
+            </span>
+<button aria-label="Set reminder" class="w-8 h-8 rounded-full bg-surface-container-low hover:bg-surface-container-high flex items-center justify-center text-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">alarm_add</span>
+</button>
+</div>
+</div>
+<!-- Tile 3: Clean Commute Suggestion -->
+<div class="bg-surface-container-lowest rounded-2xl p-space-md md:p-space-lg shadow-sm flex flex-col justify-between hover:shadow-md transition-all group">
+<div>
+<div class="flex items-center justify-between mb-space-sm">
+<span class="w-10 h-10 rounded-xl bg-secondary-container/40 text-secondary flex items-center justify-center">
+<span class="material-symbols-outlined text-[22px]">tram</span>
+</span>
+<span class="font-label-sm text-label-sm bg-secondary-container/40 text-on-secondary-container px-2 py-0.5 rounded-full font-semibold">Commute Shield</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary font-bold">Bhopal Metro / Electric Bus Route</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-2">
+              Heading to MP Nagar? Choose the <span class="font-semibold text-primary">Orange Line Metro</span> or AC EV feeder bus from Board Office rather than an open two-wheeler on Link Road No. 1 to eliminate direct PM2.5 exhaust inhalation.
+            </p>
+</div>
+<div class="pt-space-md mt-space-md flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">shield</span>
+              -62% Personal Exposure
+            </span>
+<button aria-label="View routes" class="w-8 h-8 rounded-full bg-surface-container-low hover:bg-surface-container-high flex items-center justify-center text-primary transition-colors">
+<span class="material-symbols-outlined text-[18px]">alt_route</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Community Pulse Bar (Road Dust Pilot - Arera Colony Sector E) -->
+<section class="bg-primary-container text-on-primary rounded-2xl p-space-lg shadow-md mb-space-lg relative overflow-hidden">
+<!-- Decorative radial leaf pattern overlay -->
+<div class="absolute -right-10 -top-10 w-60 h-60 rounded-full bg-secondary/15 blur-2xl pointer-events-none"></div>
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-lg relative z-10">
+<div class="flex items-start gap-space-md max-w-2xl">
+<div class="w-12 h-12 rounded-xl bg-secondary text-on-secondary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[28px]">water_drop</span>
+</div>
+<div>
+<div class="flex flex-wrap items-center gap-2 mb-1">
+<span class="bg-secondary-container text-on-secondary-container font-label-sm text-label-sm px-2.5 py-0.5 rounded-full font-bold uppercase tracking-wider">
+                Ward 46 Active Pilot
+              </span>
+<span class="text-on-primary-container font-label-sm text-label-sm">Municipal Partnership • Arera Sector E</span>
+</div>
+<h4 class="font-headline-md text-headline-md font-bold tracking-tight text-on-primary">
+              Local Road Dust Suppression Scheduled: 2:00 PM
+            </h4>
+<p class="font-body-md text-body-md text-on-primary-container mt-1">
+              Municipal misting truck deploying along <span class="text-secondary-fixed font-semibold">10 No. Market Link Road</span>. 24 neighborhood shopfront owners are currently dampening walkways to halt coarse PM10 resuspension.
+            </p>
+</div>
+</div>
+<!-- Community Call to Actions -->
+<div class="flex flex-wrap items-center gap-space-xs shrink-0 self-start lg:self-center">
+<button class="flex items-center gap-2 bg-secondary text-on-secondary hover:bg-secondary/90 px-4 py-2.5 rounded-xl font-label-md text-label-md font-semibold shadow-sm transition-all" onclick="openDustReportModal()" type="button">
+<span class="material-symbols-outlined text-[18px]">report_problem</span>
+<span>Report Dust Hotspot</span>
+</button>
+<button class="flex items-center gap-2 bg-primary/40 hover:bg-primary/70 text-on-primary px-4 py-2.5 rounded-xl font-label-md text-label-md transition-all" type="button">
+<span class="material-symbols-outlined text-[18px]">groups</span>
+<span>View Ward 46 Board</span>
+</button>
+</div>
+</div>
+<!-- Quick Action Counter Metrics -->
+<div class="mt-space-md pt-space-md border-t-0 bg-primary/20 rounded-xl p-space-sm grid grid-cols-2 sm:grid-cols-4 gap-space-sm text-center">
+<div>
+<span class="font-display-lg text-[24px] leading-tight font-bold text-secondary-fixed block">1.8 km</span>
+<span class="font-label-sm text-label-sm text-on-primary-container">Misting Coverage</span>
+</div>
+<div>
+<span class="font-display-lg text-[24px] leading-tight font-bold text-secondary-fixed block">24 Units</span>
+<span class="font-label-sm text-label-sm text-on-primary-container">Local Shops Participating</span>
+</div>
+<div>
+<span class="font-display-lg text-[24px] leading-tight font-bold text-secondary-fixed block">-34 µg/m³</span>
+<span class="font-label-sm text-label-sm text-on-primary-container">Est. Dust Drop in 2 hrs</span>
+</div>
+<div>
+<span class="font-display-lg text-[24px] leading-tight font-bold text-secondary-fixed block">12 Reports</span>
+<span class="font-label-sm text-label-sm text-on-primary-container">Resolved This Week</span>
+</div>
+</div>
+</section>
+<!-- 6. Transparency & Data Integrity Modal / Bottom Quality Bar -->
+<section class="bg-surface-container-low rounded-xl p-space-md flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary text-[24px]">verified_user</span>
+<div>
+<span class="font-label-md text-label-md text-primary font-bold block">Scientific Calibration Assurance</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Zero drift auto-zeroing conducted nightly at 03:00 AM IST. Cross-verified with MPPCB Paryavaran Parisar reference BAM-1020 monitor.
+          </p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm shrink-0">
+<a class="font-label-md text-label-md text-secondary font-bold hover:underline flex items-center gap-1" href="#">
+          Read Sensor Methodology <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+</div>
+</section>
+</div>
+<!-- Interactive Quick Dust Report Modal (Vanilla Script Controlled) -->
+<div class="fixed inset-0 z-50 bg-primary/40 backdrop-blur-sm hidden items-center justify-center p-gutter animate-fadeIn" id="dust-modal">
+<div class="bg-surface-container-lowest rounded-2xl max-w-lg w-full p-space-lg shadow-xl relative">
+<div class="flex items-center justify-between mb-space-md">
+<div class="flex items-center gap-2">
+<span class="w-8 h-8 rounded-lg bg-error-container text-error flex items-center justify-center">
+<span class="material-symbols-outlined text-[20px]">construction</span>
+</span>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">Report Road Dust / Burning</h3>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container-low flex items-center justify-center text-on-surface-variant hover:text-on-surface" onclick="closeDustReportModal()">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<form class="flex flex-col gap-space-md" onsubmit="handleDustReportSubmit(event)">
+<div>
+<label class="font-label-md text-label-md text-primary font-semibold block mb-1">Specific Location in Arera / TT Nagar</label>
+<input class="w-full bg-surface-container-low px-3 py-2.5 rounded-lg text-body-sm text-on-surface outline-none focus:ring-2 focus:ring-secondary" placeholder="e.g., Near 10 No. Market Circle, Service Road" required="" type="text"/>
+</div>
+<div>
+<label class="font-label-md text-label-md text-primary font-semibold block mb-1">Source Category</label>
+<div class="grid grid-cols-2 gap-2">
+<label class="flex items-center gap-2 bg-surface-container-low p-2 rounded-lg cursor-pointer hover:bg-surface-container">
+<input checked="" class="accent-secondary" name="source_type" type="radio" value="road_dust"/>
+<span class="font-body-sm text-body-sm text-on-surface">Unpaved Road Dust</span>
+</label>
+<label class="flex items-center gap-2 bg-surface-container-low p-2 rounded-lg cursor-pointer hover:bg-surface-container">
+<input class="accent-secondary" name="source_type" type="radio" value="waste_burning"/>
+<span class="font-body-sm text-body-sm text-on-surface">Leaf / Waste Burning</span>
+</label>
+<label class="flex items-center gap-2 bg-surface-container-low p-2 rounded-lg cursor-pointer hover:bg-surface-container">
+<input class="accent-secondary" name="source_type" type="radio" value="construction"/>
+<span class="font-body-sm text-body-sm text-on-surface">Open Construction</span>
+</label>
+<label class="flex items-center gap-2 bg-surface-container-low p-2 rounded-lg cursor-pointer hover:bg-surface-container">
+<input class="accent-secondary" name="source_type" type="radio" value="other"/>
+<span class="font-body-sm text-body-sm text-on-surface">Other Air Irritant</span>
+</label>
+</div>
+</div>
+<div>
+<label class="font-label-md text-label-md text-primary font-semibold block mb-1">Description &amp; Urgency</label>
+<textarea class="w-full bg-surface-container-low px-3 py-2.5 rounded-lg text-body-sm text-on-surface outline-none focus:ring-2 focus:ring-secondary" placeholder="Brief details to help municipal misting teams locate the site..." rows="2"></textarea>
+</div>
+<div class="flex items-center justify-end gap-space-xs mt-space-xs">
+<button class="px-4 py-2 rounded-lg text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-low" onclick="closeDustReportModal()" type="button">Cancel</button>
+<button class="bg-primary-container text-on-primary hover:bg-primary px-5 py-2 rounded-lg font-label-md text-label-md font-semibold transition-all" type="submit">Submit to Ward Mesh</button>
+</div>
+</form>
+</div>
+</div>
+<!-- Notification Toast Container -->
+<div class="fixed bottom-6 right-6 z-50 bg-primary-container text-on-primary px-4 py-3 rounded-xl shadow-xl flex items-center gap-3 transition-opacity duration-300 opacity-0 pointer-events-none" id="toast-msg">
+<span class="material-symbols-outlined text-secondary-fixed text-[22px]">check_circle</span>
+<span class="font-body-sm text-body-sm font-medium" id="toast-text">Daily Air Audit PDF prepared. Downloading...</span>
+</div>
+<script>
+    let isStaleSimulated = false;
+
+    function toggleTelemetrySim() {
+      isStaleSimulated = !isStaleSimulated;
+      const banner = document.getElementById('stale-alert-banner');
+      const label = document.getElementById('latency-label');
+      const aqiValue = document.getElementById('main-aqi-value');
+
+      if (isStaleSimulated) {
+        banner.classList.remove('hidden');
+        label.innerText = 'Reset to Live Feed';
+        aqiValue.innerText = '172';
+        showToast('Simulating delayed transmission (>68m stale data). Backup mesh engaged.');
+      } else {
+        banner.classList.add('hidden');
+        label.innerText = 'Simulate Latency';
+        aqiValue.innerText = '168';
+        showToast('Restored calibrated live feed from Paryavaran Parisar Station.');
+      }
+    }
+
+    function downloadAuditReport() {
+      showToast('Generating official 24-hr MPPCB-standard Air Quality Audit for Bhopal South...');
+      setTimeout(() => {
+        showToast('Daily Air Audit PDF downloaded successfully.');
+      }, 1500);
+    }
+
+    function openDustReportModal() {
+      const modal = document.getElementById('dust-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeDustReportModal() {
+      const modal = document.getElementById('dust-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function handleDustReportSubmit(e) {
+      e.preventDefault();
+      closeDustReportModal();
+      showToast('Dust report logged to Ward 46 Action Team. Verification SMS dispatched.');
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast-msg');
+      const toastText = document.getElementById('toast-text');
+      toastText.innerText = message;
+      toast.classList.remove('opacity-0', 'pointer-events-none');
+      toast.classList.add('opacity-100');
+
+      setTimeout(() => {
+        toast.classList.remove('opacity-100');
+        toast.classList.add('opacity-0', 'pointer-events-none');
+      }, 3500);
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-low mt-space-xl py-space-xl"><div class="w-full max-w-[1280px] mx-auto px-gutter flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex flex-col gap-1 text-center md:text-left"><div class="flex items-center justify-center md:justify-start gap-space-xs"><span class="font-label-md text-label-md text-primary font-bold">BreatheWise MP</span><span class="w-1.5 h-1.5 rounded-full bg-secondary inline-block"></span><span class="font-label-sm text-label-sm text-on-surface-variant">Bhopal Clean Air Pilot v1.0</span></div><p class="font-body-sm text-body-sm text-on-surface-variant">Empowering families, societies, and ward committees with real-time breathable data intelligence.</p></div><div class="flex flex-wrap items-center justify-center gap-space-md font-label-md text-label-md text-on-surface-variant"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-secondary">verified_user</span> CPCB / MPPCB Open Data Standard</span><span class="flex items-center gap-1"><span class="material-symbols-outlined text-[16px] text-secondary">lock</span> Privacy &amp; Consent First</span><span class="text-outline-variant">•</span><span>© 2024 BreatheWise Foundation</span></div></div></footer></body></html>
